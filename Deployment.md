@@ -218,11 +218,32 @@ If there are no errors, restart NGINX so the changes take effect:
 <details>
   <summary>Use Certbot on Nginx to support HTTPS</summary>
   
-There is a process using the tool "certbot --nginx" that will turn your original nginx configuration file into a https supported configuration.   
+There is a process using the tool "certbot --nginx" that will turn your original nginx configuration file into a https supported configuration.  To install certbot, you first need to install snap.
+
+Installing snap on Raspberry Pi OS requires reboot.
+```
+$ sudo apt update
+$ sudo apt install snapd
+$ sudo reboot
+```
+
+After this, install the core snap and refresh in order to get the latest snapd.
+```
+$ sudo snap install core; sudo snap refresh core
+```
+
+Run this command on the command line on the machine to install Certbot.
+```
+$ sudo snap install --classic certbot
+$ sudo ln -s /snap/bin/certbot /usr/bin/certbot
+```
+
+Run this command to get a certificate and have Certbot edit your nginx configuration automatically to serve it, turning on HTTPS access in a single step.  Sample dialog and prompt responses follow.
 
 ```
-pi@raspberrypi:/etc/nginx/sites-enabled $ cd /etc/nginx/
-pi@raspberrypi:/etc/nginx $ sudo certbot --nginx
+$ sudo certbot --nginx
+```
+```
 Saving debug log to /var/log/letsencrypt/letsencrypt.log
 Plugins selected: Authenticator nginx, Installer nginx
 
