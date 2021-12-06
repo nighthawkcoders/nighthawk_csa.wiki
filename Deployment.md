@@ -214,6 +214,10 @@ If there are no errors, restart NGINX so the changes take effect:
 </details>
 
 ## Prepare Nginx configurations for HTTPS
+
+<details>
+  <summary>Enable Nginx to support HTTPS</summary>
+  
 There is a process using the tool "certbot --nginx" that will turn your original nginx configuration file into a https supported configuration.   For illustration, here is a look at the resulting file.  You do not need to type this in, "certbot" will make it from your orginal file.
 
 ```
@@ -247,3 +251,4 @@ server {
     return 404; # managed by Certbot
 
 ```
+</details>
