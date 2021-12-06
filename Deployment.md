@@ -196,8 +196,8 @@ If there are no errors, restart NGINX so the changes take effect:
 + REPLACE freenom config with your-domain and your-public-ip, make one or more a records for each project
 ```
 
-#### This illustration shows configuration of A records within the domain
-<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/freenom.png">
+#### This illustration shows configuration of A records within the domain.  As an advanced configuration, it shows configurations of CNAME records which are used for setting up subdomains.  All records resolve to the same IP address.
+<img src="https://github.com/nighthawkcoders/flask-idea-homesite/blob/master/assets/dns.png" width="600">
 </details>
 
 
