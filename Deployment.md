@@ -212,3 +212,38 @@ If there are no errors, restart NGINX so the changes take effect:
 #### This illustration shows configuration of HTTP, as well as some other common service to access a Private IP host computer through port forwarding.  It is always recommended to minimize access points from internet to your home network.
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png" width="600">
 </details>
+
+## Prepare Nginx configurations for HTTPS
+There is a process using the tool "certbot --nginx" that will turn your original nginx configuration file into a https supported configuration.   For illustration, here is a look at the resulting file.  You do not need to type this in, "certbot" will make it from your orginal file.
+
+```
+server { 
+
+    server_name csa.nighthawkcodingsociety.com;
+
+    location / {
+        include proxy_params;
+        proxy_pass http://localhost:8080;
+    }
+
+
+    listen [::]:443 ssl; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/nighthawkcodingsociety.com-0001/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/nighthawkcodingsociety.com-0001/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+}
+
+server {
+    if ($host = csa.nighthawkcodingsociety.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+    listen 80;
+    listen [::]:80; 
+
+    server_name csa.nighthawkcodingsociety.com;
+    return 404; # managed by Certbot
+
+```
