@@ -268,13 +268,9 @@ Plugins selected: Authenticator nginx, Installer nginx
 Which names would you like to activate HTTPS for?
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 1: nighthawkcodingsociety.com
-...
-7: csa.nighthawkcodingsociety.com
-8: csp.nighthawkcodingsociety.com
-...
-33: wasc.nighthawkcodingsociety.com
-34: wave.nighthawkcodingsociety.com
-35: www.nighthawkcodingsociety.com
+2: csa.nighthawkcodingsociety.com
+3: csp.nighthawkcodingsociety.com
+4: flm.nighthawkcodingsociety.com
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 Select the appropriate numbers separated by commas and/or spaces, or leave input
 blank to select all options shown (Enter 'c' to cancel):    
@@ -291,18 +287,16 @@ What would you like to do?
 Select the appropriate number [1-2] then [enter] (press 'c' to cancel): 2
 Renewing an existing certificate
 Performing the following challenges:
-http-01 challenge for antsapi.nighthawkcodingsociety.com
-...
+http-01 challenge for nighthawkcodingsociety.com
+http-01 challenge for csa.nighthawkcodingsociety.com
+http-01 challenge for cso.nighthawkcodingsociety.com
 http-01 challenge for flm.nighthawkcodingsociety.com
-http-01 challenge for www.nighthawkcodingsociety.com
 Waiting for verification...
 Cleaning up challenges
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_society
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_csa
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_csp
-...
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_wasc
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_society
+Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_flm
 
 Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
@@ -313,32 +307,25 @@ change by editing your web server's configuration.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 Select the appropriate number [1-2] then [enter] (press 'c' to cancel): 2
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_society
-...
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_csa
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_csp
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_wasc
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_society
+Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_flm
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 Your existing certificate has been successfully renewed, and the new certificate
 has been installed.
 
 The new certificate covers the following domains:
-https://nighthawkcodingsociety.com, https://antsapi.nighthawkcodingsociety.com,
-https://csa.nighthawkcodingsociety.com, https://csp.nighthawkcodingsociety.com,
-https://fish.nighthawkcodingsociety.com, https://flm.nighthawkcodingsociety.com,
-...
-https://wave.nighthawkcodingsociety.com, and
-https://www.nighthawkcodingsociety.com
+https://nighthawkcodingsociety.com, 
+https://csa.nighthawkcodingsociety.com, 
+https://csp.nighthawkcodingsociety.com, and
+https://flm.nighthawkcodingsociety.com,
 
 You should test your configuration at:
 https://www.ssllabs.com/ssltest/analyze.html?d=nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=csa.nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=csp.nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=flm.nighthawkcodingsociety.com
-...
-https://www.ssllabs.com/ssltest/analyze.html?d=wasc.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=www.nighthawkcodingsociety.com
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 IMPORTANT NOTES:
@@ -361,7 +348,7 @@ IMPORTANT NOTES:
 <details>
   <summary>Illustration of Nginx configuration after Certbot additions for HTTPS</summary>
   
-This configuration is not typed.  It is provided here to illustrate what the result should look like.  Compare this with the originally typed nginx configuration to see deltas from the certbot process.
+This configuration is not typed.  It is provided here to illustrate how SSL is incorporated.   This file is changed by certbot from our  originally typed nginx configuration.  Pure magic!!!
 
 ```
 server { 
@@ -370,7 +357,7 @@ server {
 
     location / {
         include proxy_params;
-        proxy_pass http://localhost:8080;
+        proxy_pass http://localhost:8081;
     }
 
 
