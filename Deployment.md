@@ -212,12 +212,12 @@ If there are no errors, restart NGINX so the changes take effect:
 #### This illustration shows configuration of HTTP, as well as some other common service to access a Private IP host computer through port forwarding.  It is always recommended to minimize access points from internet to your home network.
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png" width="600">
 
-#### This illustration shows configuration of HTTPS
+#### This illustration shows configuration of HTTPS, required for SSL
 <img src="https://github.com/nighthawkcoders/flask-idea-homesite/blob/master/assets/SSLPortForward.png" width="600">
 
 </details>
 
-## Prepare Nginx configurations for HTTPS, make sure you have completed Port Forwarding!
+## Prepare Nginx configurations for HTTPS
 
 <details>
   <summary>Use Certbot on Nginx to support HTTPS</summary>
