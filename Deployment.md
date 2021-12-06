@@ -213,7 +213,7 @@ If there are no errors, restart NGINX so the changes take effect:
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png" width="600">
 
 #### This illustration shows configuration of HTTPS
-<img src="https://github.com/nighthawkcoders/flask-idea-homesite/blob/master/assets/SSLPortForward.png">
+<img src="https://github.com/nighthawkcoders/flask-idea-homesite/blob/master/assets/SSLPortForward.png" width="600">
 
 </details>
 
