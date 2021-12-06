@@ -164,12 +164,12 @@ $ sudo systemctl enable nighthawk_csa
 <details>
   <summary>Enable Nginx to retrieve Java Web Application on external request (Reverse Proxy)!</summary>
   
-File is located at /etc/nginx/sites-available/nighthawk_csa 
+File is located at /etc/nginx/sites-available/nighthawk 
 ```
 server {
     listen 80;
     listen [::]:80;
-    server_name csa.nighthawkcodingsociety.com;
+    server_name nighthawkcodingsociety.com;
 
     location / {
         proxy_pass http://localhost:8080;
@@ -184,6 +184,19 @@ Link configuration to enabled location and test to make sure there are no errors
 If there are no errors, restart NGINX so the changes take effect:
 
     $ sudo systemctl restart nginx
+
+Advanced, if you setup a second application, you will need a subdomain (csa) and alter runtime port (8081).  File is located at /etc/nginx/sites-available/nighthawk_csa 
+```
+server {
+    listen 80;
+    listen [::]:80;
+    server_name csa.nighthawkcodingsociety.com;
+
+    location / {
+        proxy_pass http://localhost:8081;
+    }
+}
+```
   
 </details>
     
