@@ -229,37 +229,10 @@ Plugins selected: Authenticator nginx, Installer nginx
 Which names would you like to activate HTTPS for?
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 1: nighthawkcodingsociety.com
-2: antsapi.nighthawkcodingsociety.com
-3: battleship.nighthawkcodingsociety.com
-4: booleans.nighthawkcodingsociety.com
-5: climatechange.nighthawkcodingsociety.com
-6: cowboys.nighthawkcodingsociety.com
+...
 7: csa.nighthawkcodingsociety.com
 8: csp.nighthawkcodingsociety.com
-9: drone.nighthawkcodingsociety.com
-10: fish.nighthawkcodingsociety.com
-11: flm.nighthawkcodingsociety.com
-12: freekashmir.nighthawkcodingsociety.com
-13: hawkers.nighthawkcodingsociety.com
-14: kpop.nighthawkcodingsociety.com
-15: lavalamps.nighthawkcodingsociety.com
-16: linkdn.nighthawkcodingsociety.com
-17: lions.nighthawkcodingsociety.com
-18: music.nighthawkcodingsociety.com
-19: oompaloompas.nighthawkcodingsociety.com
-20: overflow.nighthawkcodingsociety.com
-21: p3cowboys.nighthawkcodingsociety.com
-22: parrot-music.nighthawkcodingsociety.com
-23: pieceofthepi.nighthawkcodingsociety.com
-24: pokemongame.nighthawkcodingsociety.com
-25: portfolio.nighthawkcodingsociety.com
-26: rain.nighthawkcodingsociety.com
-27: rice.nighthawkcodingsociety.com
-28: schlimes.nighthawkcodingsociety.com
-29: snake-eyes.nighthawkcodingsociety.com
-30: thegroup.nighthawkcodingsociety.com
-31: thesmack.nighthawkcodingsociety.com
-32: vlibrary.nighthawkcodingsociety.com
+...
 33: wasc.nighthawkcodingsociety.com
 34: wave.nighthawkcodingsociety.com
 35: www.nighthawkcodingsociety.com
@@ -280,61 +253,16 @@ Select the appropriate number [1-2] then [enter] (press 'c' to cancel): 2
 Renewing an existing certificate
 Performing the following challenges:
 http-01 challenge for antsapi.nighthawkcodingsociety.com
-http-01 challenge for battleship.nighthawkcodingsociety.com
-http-01 challenge for booleans.nighthawkcodingsociety.com
-http-01 challenge for cowboys.nighthawkcodingsociety.com
-http-01 challenge for fish.nighthawkcodingsociety.com
+...
 http-01 challenge for flm.nighthawkcodingsociety.com
-http-01 challenge for freekashmir.nighthawkcodingsociety.com
-http-01 challenge for hawkers.nighthawkcodingsociety.com
-http-01 challenge for kpop.nighthawkcodingsociety.com
-http-01 challenge for lions.nighthawkcodingsociety.com
-http-01 challenge for oompaloompas.nighthawkcodingsociety.com
-http-01 challenge for overflow.nighthawkcodingsociety.com
-http-01 challenge for p3cowboys.nighthawkcodingsociety.com
-http-01 challenge for parrot-music.nighthawkcodingsociety.com
-http-01 challenge for portfolio.nighthawkcodingsociety.com
-http-01 challenge for rain.nighthawkcodingsociety.com
-http-01 challenge for rice.nighthawkcodingsociety.com
-http-01 challenge for snake-eyes.nighthawkcodingsociety.com
-http-01 challenge for wave.nighthawkcodingsociety.com
 http-01 challenge for www.nighthawkcodingsociety.com
 Waiting for verification...
 Cleaning up challenges
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_society
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/antsapi
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/battleship
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p1-booleans
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/climatechange
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p2cowboys
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_csa
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_csp
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/drone_csa
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p4fish
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/jetbrains_flm
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p1-freekashmir
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/ducksite
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p4-kpop
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/lavalamps
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/linkdn
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/Lions
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/music
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p4-oompaloompas
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p1-overflow
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/Cowboys
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/parrots
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/waveTwo
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/slackbots
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/flask_portfolio
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/rain
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/p1-rice
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/schlimesite
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/snake-eyes
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/roopsite
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/thesmack
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/virtuallibrary
+...
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_wasc
-Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/wave
 Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/nighthawk_society
 
 Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.
@@ -346,39 +274,10 @@ change by editing your web server's configuration.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 Select the appropriate number [1-2] then [enter] (press 'c' to cancel): 2
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_society
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/antsapi
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/battleship
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p1-booleans
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/climatechange
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p2cowboys
+...
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_csa
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_csp
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/drone_csa
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p4fish
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/jetbrains_flm
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p1-freekashmir
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/ducksite
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p4-kpop
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/lavalamps
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/linkdn
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/Lions
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/music
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p4-oompaloompas
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p1-overflow
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/Cowboys
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/parrots
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/waveTwo
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/slackbots
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/flask_portfolio
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/rain
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/p1-rice
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/schlimesite
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/snake-eyes
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/roopsite
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/thesmack
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/virtuallibrary
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_wasc
-Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/wave
 Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/nighthawk_society
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
@@ -387,73 +286,19 @@ has been installed.
 
 The new certificate covers the following domains:
 https://nighthawkcodingsociety.com, https://antsapi.nighthawkcodingsociety.com,
-https://battleship.nighthawkcodingsociety.com,
-https://booleans.nighthawkcodingsociety.com,
-https://climatechange.nighthawkcodingsociety.com,
-https://cowboys.nighthawkcodingsociety.com,
 https://csa.nighthawkcodingsociety.com, https://csp.nighthawkcodingsociety.com,
-https://drone.nighthawkcodingsociety.com,
 https://fish.nighthawkcodingsociety.com, https://flm.nighthawkcodingsociety.com,
-https://freekashmir.nighthawkcodingsociety.com,
-https://hawkers.nighthawkcodingsociety.com,
-https://kpop.nighthawkcodingsociety.com,
-https://lavalamps.nighthawkcodingsociety.com,
-https://linkdn.nighthawkcodingsociety.com,
-https://lions.nighthawkcodingsociety.com,
-https://music.nighthawkcodingsociety.com,
-https://oompaloompas.nighthawkcodingsociety.com,
-https://overflow.nighthawkcodingsociety.com,
-https://p3cowboys.nighthawkcodingsociety.com,
-https://parrot-music.nighthawkcodingsociety.com,
-https://pieceofthepi.nighthawkcodingsociety.com,
-https://pokemongame.nighthawkcodingsociety.com,
-https://portfolio.nighthawkcodingsociety.com,
-https://rain.nighthawkcodingsociety.com,
-https://rice.nighthawkcodingsociety.com,
-https://schlimes.nighthawkcodingsociety.com,
-https://snake-eyes.nighthawkcodingsociety.com,
-https://thegroup.nighthawkcodingsociety.com,
-https://thesmack.nighthawkcodingsociety.com,
-https://vlibrary.nighthawkcodingsociety.com,
-https://wasc.nighthawkcodingsociety.com,
+...
 https://wave.nighthawkcodingsociety.com, and
 https://www.nighthawkcodingsociety.com
 
 You should test your configuration at:
 https://www.ssllabs.com/ssltest/analyze.html?d=nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=antsapi.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=battleship.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=booleans.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=climatechange.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=cowboys.nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=csa.nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=csp.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=drone.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=fish.nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=flm.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=freekashmir.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=hawkers.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=kpop.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=lavalamps.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=linkdn.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=lions.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=music.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=oompaloompas.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=overflow.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=p3cowboys.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=parrot-music.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=pieceofthepi.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=pokemongame.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=portfolio.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=rain.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=rice.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=schlimes.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=snake-eyes.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=thegroup.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=thesmack.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=vlibrary.nighthawkcodingsociety.com
+...
 https://www.ssllabs.com/ssltest/analyze.html?d=wasc.nighthawkcodingsociety.com
-https://www.ssllabs.com/ssltest/analyze.html?d=wave.nighthawkcodingsociety.com
 https://www.ssllabs.com/ssltest/analyze.html?d=www.nighthawkcodingsociety.com
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
