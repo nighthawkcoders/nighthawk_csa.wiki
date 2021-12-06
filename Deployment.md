@@ -337,14 +337,13 @@ IMPORTANT NOTES:
    Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
    Donating to EFF:                    https://eff.org/donate-le
 
-pi@raspberrypi:/etc/nginx $ 
 ```
 </details>
 
 <details>
   <summary>Illustration of Nginx configuration after Certbot additions for HTTPS</summary>
   
-This configuration is not typed.  It is provided here to illustrate what the result should look like.  Compare this with originally typed configuration to see deltas from process.
+This configuration is not typed.  It is provided here to illustrate what the result should look like.  Compare this with the originally typed nginx configuration to see deltas from the certbot process.
 
 ```
 server { 
