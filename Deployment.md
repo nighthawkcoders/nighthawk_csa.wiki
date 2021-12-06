@@ -168,14 +168,15 @@ File is located at /etc/nginx/sites-available/nighthawk_csa
 ```
 server {
     listen 80;
-    server_name csa.nighthawkcoders.cf;
+    listen [::]:80;
+    server_name csa.nighthawkcodingsociety.com;
 
     location / {
         proxy_pass http://localhost:8080;
     }
 }
 ```
-Test the configuration to make sure there are no errors:
+Link configuration to enabled location and test to make sure there are no errors:
 
     $ sudo ln -s /etc/nginx/sites-available/nighthawk_csa /etc/nginx/sites-enabled
     $ sudo nginx -t
