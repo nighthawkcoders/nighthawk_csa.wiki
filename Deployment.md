@@ -1,4 +1,4 @@
-## Instruction on purchasing and setting up a Raspberry Pi (RPi)
+## Raspberry Pi (RPi) Purchase and Setup
 <details>
   <summary>Click for Raspberry Pi 4 purchase!</summary>
 
