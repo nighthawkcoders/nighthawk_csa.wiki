@@ -206,14 +206,18 @@ If there are no errors, restart NGINX so the changes take effect:
 
 ```diff
 - Your Public IP Address needs to connect to your host on Private IP network through Port Forwarding 
-+ PROCESS will vary on every home network, but basic premis is to Port forward external port 80 to your Private Host (aka RPi) on internal port 80
++ PROCESS will vary on every home network, but basic premiss is to Port forward HTTP external port 80 to your Private Host (aka RPi) on internal port 80.  Also HTTPS external port 443 to Private HOST internal port 443
 ```
 
 #### This illustration shows configuration of HTTP, as well as some other common service to access a Private IP host computer through port forwarding.  It is always recommended to minimize access points from internet to your home network.
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png" width="600">
+
+#### This illustration shows configuration of HTTPS
+<img src="https://github.com/nighthawkcoders/flask-idea-homesite/blob/master/assets/SSLPortForward.png">
+
 </details>
 
-## Prepare Nginx configurations for HTTPS
+## Prepare Nginx configurations for HTTPS, make sure you have completed Port Forwarding!
 
 <details>
   <summary>Use Certbot on Nginx to support HTTPS</summary>
