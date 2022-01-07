@@ -1,18 +1,18 @@
 Student BOF review.  Layout and Design  Manager is responsible.
 
 Intentions with View and Thymeleaf and Layouts
-Bootstrap starter template
-layout.html
-Establishing consistent style across HTML, review starter templates
-Containers, Grids , Cards,  Navbars
-head, style, script, body
-binary.html example and demo
+* [Bootstrap starter template](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template)
+* [layout.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/layout.html)
+* Establishing consistent style across HTML, review [starter templates](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/resources/templates/starters)
+* [Containers](https://getbootstrap.com/docs/5.0/layout/containers/), Grids , Cards,  Navbars
+* head, style, script, body [overview]( https://padlet.com/jmortensen7/weblayout)
+* [binary.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/frontend/binary.html) example and demo
 
 
 Dark Mode Example
-The Society standard requires Light and Dark design considerations for each page, review runtime menu
-Introduction to Sassy CSS (SCCS), this is used to support Dark Mode independent color overrides of Bootstrap, custom.sccs
-Local storage and Java Script
+* The Society standard requires Light and Dark design considerations for each page, review runtime menu
+* Introduction to Sassy CSS (SCCS), this is used to support Dark Mode independent color overrides of Bootstrap, custom.sccs
+* Local storage and Java Script
 
 
 Sassy CSS Installation Requirements
