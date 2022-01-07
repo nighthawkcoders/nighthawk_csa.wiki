@@ -24,12 +24,12 @@ From Terminal in IntelliJ, MacOs requires "sudo" on 1st two commands
 * npm install bootstrap
 
 ### In .gitignore add lines...
-
+'''
 node_modules
 /node_modules/.package-lock.json
 /package.json
 /package-lock.json
-
+'''
 
 ### In IntelliJ Plugins add "File Watcher"
 
