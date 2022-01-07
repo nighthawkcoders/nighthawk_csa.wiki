@@ -23,7 +23,7 @@ From Terminal in IntelliJ, MacOs requires "sudo" on 1st two commands
 * npm install --global less
 * npm install bootstrap
 
-###In .gitignore add lines...
+### In .gitignore add lines...
 
 node_modules
 /node_modules/.package-lock.json
