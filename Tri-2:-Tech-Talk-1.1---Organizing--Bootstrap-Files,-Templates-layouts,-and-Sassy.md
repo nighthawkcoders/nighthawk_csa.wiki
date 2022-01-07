@@ -1,7 +1,7 @@
 # Layout and Design.
-## Design Manager is responsible.
+### Design Manager is responsible.
 
-# Intentions with View and Thymeleaf and Layouts
+## Intentions with View and Thymeleaf and Layouts
 * [Bootstrap starter template](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template)
 * [layout.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/layout.html)
 * Establishing consistent style across HTML, review [starter templates](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/resources/templates/starters)
@@ -10,13 +10,13 @@
 * [binary.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/frontend/binary.html) example and demo
 
 
-# Dark Mode Example
+## Dark Mode Example
 * The Society standard requires Light and Dark design considerations for each page, review runtime menu
 * Introduction to Sassy CSS (SCCS), this is used to support Dark Mode independent color overrides of Bootstrap, custom.sccs
 * Local storage and Java Script
 
 
-# Sassy CSS Installation Requirements
+## Sassy CSS Installation Requirements
 Install [node.js](https://nodejs.org/en/)
 From Terminal in IntelliJ, MacOs requires "sudo" on 1st two commands
 * npm install -g sass
