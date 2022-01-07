@@ -13,7 +13,7 @@
 ## Dark Mode Example
 * The Society standard requires Light and Dark design considerations for each page, review runtime menu
 * Introduction to Sassy CSS (SCCS), this is used to support Dark Mode independent color overrides of Bootstrap, [custom.sccs](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/resources/static/scss)
-* Local storage and Java Script
+* Local storage and Java Script ([usage](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/fragments/nav.html))
 
 
 ## Sassy CSS Installation Requirements
