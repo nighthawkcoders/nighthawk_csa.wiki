@@ -16,7 +16,7 @@ Dark Mode Example
 
 
 Sassy CSS Installation Requirements
-Install node.js
+Install [node.js](https://nodejs.org/en/)
 From Terminal in IntelliJ, MacOs requires "sudo" on 1st two commands
 * npm install -g sass
 * npm install --global less
