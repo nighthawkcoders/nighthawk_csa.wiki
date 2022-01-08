@@ -1,5 +1,5 @@
 # Tech Talk 5: Data Ops
-### College Board Focused Concepts and Algorithms.  Refer to the README for resources and details.
+### College Board Focused Concepts and Algorithms.  Refer to the README for additional resources and details.
 
 #### [README](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/DataOps.md)
 #### [Java Code](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps)
