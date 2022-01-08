@@ -12,3 +12,7 @@
 
 #### The result is displayed as a Sorted List 
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/Sorting.png" height="200">
+
+### Extra Credit Challenges.
+1. Pull or copy code and run Demo.
+2. Class Definition, toString, Enum Key.  Hack: Add new data set to the package.
