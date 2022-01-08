@@ -15,4 +15,5 @@
 
 ### Extra Credit Challenges.
 1. Pull or copy code and run Demo.
-2. Class Definition, toString, Enum Key.  Hack: Add new data set to the package.
+1. CB required. Class Definition, toString, Enum Key.  Hack: Add new data set to the package.
+1. PBL expertise.  Add front end for data set and add to Controller.
