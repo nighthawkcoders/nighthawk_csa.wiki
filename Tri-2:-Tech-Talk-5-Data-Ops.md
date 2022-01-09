@@ -15,5 +15,6 @@
 
 ### Extra Credit Challenges.
 1. Pull or copy code and run Demo.
-1. CB required. Class Definition, toString, Enum Key.  Hack: Add a new Class and Data set to the package, create Tester.  Tell me what you learn about Static, Enums, the Object Class, and Inheritance Hierarchies as you do this exercise.
+1. CB required. Class Definition, toString, Enum Key.  Hack: Add a password generating Class and Data set to the package, create Tester and generate 10 passwords for review.  Password is at least 8 characters—the more characters. A mixture of both uppercase and lowercase letters. A mixture of letters and numbers. Inclusion of at least one special character, e.g., ! @ # ? ], do not use < or >. Tell me what you learn about Static, Enums, the Object Class, and Inheritance Hierarchies as you do this exercise.  
 1. PBL expertise.  Add data set to the Controller tester.
+1. PBL expertise.  Add to Frontend view.
