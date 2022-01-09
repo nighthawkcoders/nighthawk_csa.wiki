@@ -13,9 +13,14 @@
 #### The result is displayed as a Sorted List 
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/Sorting.png" height="200">
 
+### Required.  Pull and/or copy code and run Alphabet, CupCakes, and Animal testers.  
+1. Describe important Use Cases in these examples using Static.
+1. Explain default properties of an Enum ... Static?  Public or Private?  Final?
+1. Enumerate some methods of the Object Class, or any Class.
+1. Observe and describe class and object hierarchies when initializing, passing, and casting Objects.
+
 ### Extra Credit Challenges.
-1. Pull or copy code and run Demo.
 1. Fun. Solve the 3 Musketeer Password: 14*&*41
-1. CB required. Class Definition, toString, Enum Key.  Hack: Add a password generating Class to the package, create Tester and generate 10 passwords for review.  Password is at least 8 characters—the more characters. A mixture of both uppercase and lowercase letters. A mixture of letters and numbers. Inclusion of at least one special character, e.g., ! @ # ? ], do not use < or >. Tell me what you learn about Static, Enums, the Object Class, and Inheritance Hierarchies as you do this exercise.  
+1. CB learning. Hack: Add a password generating Class to the package, create Tester and generate 10 passwords for review.  Password is at least 8 characters—the more characters. A mixture of both uppercase and lowercase letters. A mixture of letters and numbers. Inclusion of at least one special character, e.g., ! @ # ? ], do not use < or >.
 1. PBL expertise.  Add data set to the Controller tester.
 1. PBL expertise.  Add to Frontend view.
