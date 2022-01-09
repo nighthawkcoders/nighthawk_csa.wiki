@@ -1,4 +1,5 @@
 ## College Board Focused Concepts and Algorithms.  Refer to the README for additional resources and details.
+#### This Tech Talk will only focus on enumerated values, extend, override.
 
 #### [README](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/DataOps.md)
 #### [Java Code](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps)
@@ -14,5 +15,5 @@
 
 ### Extra Credit Challenges.
 1. Pull or copy code and run Demo.
-1. CB required. Class Definition, toString, Enum Key.  Hack: Add new data set to the package.
-1. PBL expertise.  Add front end for data set and add to Controller.
+1. CB required. Class Definition, toString, Enum Key.  Hack: Add a new Class and Data set to the package, create Tester.
+1. PBL expertise.  Add data set to the Controller tester.
