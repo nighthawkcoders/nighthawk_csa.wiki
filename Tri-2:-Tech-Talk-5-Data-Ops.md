@@ -1,5 +1,5 @@
 ## College Board Focused Concepts and Algorithms.  Refer to the README for additional resources and details.
-#### This Tech Talk will only focus on enumerated values, extend, override.
+#### This Tech Talk will only focus on Statics, ENUMs, and Inheritance Hierarchies.
 
 #### [README](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/DataOps.md)
 #### [Java Code](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps)
