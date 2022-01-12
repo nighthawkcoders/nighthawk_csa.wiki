@@ -13,6 +13,18 @@
 #### The result is displayed as a Sorted List 
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/Sorting.png" height="200">
 
+### Hierarchy of Objects
+Every 'Object' contains a Hierarch.  'Object' itself being the 1st or primordial object of Java.  In DataOps the object 'Generics' was created to serve as an hierarchical basis of all object used in this package.  All other objects in this example extend from 'Generics'.   FYI, under the hood 'Generics' is extended from 'Object'.
+<img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/objects.png" height="200">
+
+
+### Information about Enums
+Enums look confusing but are fairly simple. They are used to declare constants and are frequently used in higher-level Java to avoid errors and improve compile time. They are much more efficient at checking things in if/switch statements. An example of a enum can be whenever we need to utilize any color in Java - we depend on the built-in "Color" class and get a color by calling Color.<COLOR>, for example Color.BLUE. Each color is constant and does not change - it simply holds RGB characteristics that allow Java to use that specific color.
+
+Here's a simple example of the usage of an enum:
+
+<img src="https://appdividend.com/wp-content/uploads/2019/05/Java-Enum-Tutorial-With-Example-Enumeration-Class-in-Java.png" height="500" width = "500">
+
 ### Required.  Pull and/or copy code and run Alphabet, CupCakes, and Animal testers.  
 1. Describe important Use Cases in these examples using Static.
 1. Explain default properties of an Enum ... Static?  Public or Private?  Final?
@@ -26,12 +38,7 @@
 1. PBL expertise.  Add to Frontend view.
 
 
-### Information about Enums
-Enums look confusing but are fairly simple. They are used to declare constants and are frequently used in higher-level Java to avoid errors and improve compile time. They are much more efficient at checking things in if/switch statements. An example of a enum can be whenever we need to utilize any color in Java - we depend on the built-in "Color" class and get a color by calling Color.<COLOR>, for example Color.BLUE. Each color is constant and does not change - it simply holds RGB characteristics that allow Java to use that specific color.
 
-Here's a simple example of the usage of an enum:
-
-<img src="https://appdividend.com/wp-content/uploads/2019/05/Java-Enum-Tutorial-With-Example-Enumeration-Class-in-Java.png" height="500" width = "500">
 
 
 
