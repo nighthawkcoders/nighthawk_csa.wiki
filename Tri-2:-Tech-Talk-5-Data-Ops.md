@@ -30,7 +30,8 @@
 Enums look confusing but are fairly simple. They are used to declare constants and are frequently used in higher-level Java to avoid errors and improve compile time. They are much more efficient at checking things in if/switch statements. An example of a enum can be whenever we need to utilize any color in Java - we depend on the built-in "Color" class and get a color by calling Color.<COLOR>, for example Color.BLUE. Each color is constant and does not change - it simply holds RGB characteristics that allow Java to use that specific color.
 
 Here's a simple example of the usage of an enum:
-<img src="https://appdividend.com/wp-content/uploads/2019/05/Java-Enum-Tutorial-With-Example-Enumeration-Class-in-Java.png" height="200">
+
+<img src="https://appdividend.com/wp-content/uploads/2019/05/Java-Enum-Tutorial-With-Example-Enumeration-Class-in-Java.png" height="500" width = "500">
 
 
 ### Information about Insertion, Merge, & Selection Sort
