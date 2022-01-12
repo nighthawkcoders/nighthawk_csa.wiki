@@ -34,19 +34,5 @@ Here's a simple example of the usage of an enum:
 <img src="https://appdividend.com/wp-content/uploads/2019/05/Java-Enum-Tutorial-With-Example-Enumeration-Class-in-Java.png" height="500" width = "500">
 
 
-### Information about Insertion, Merge, & Selection Sort
-For the AP exam, there are three main sort algorithms you will need to know and be able to use fluently: insertion, merge, and selection sort.
 
-1. **Insertion Sort**
-This is a recursive sort algorithm that sorts elements in an array or list as if we were playing cards. It is one of the simplest sort algorithms. It simply moves from index [0] to index [n-1] recursively.
-Insertion sort is used in this lab utilizing Java's built in class for it, but you will need to know how to utilize it by hand for the AP exam.
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/insertion_sort-recursion.png" height="200">
-
-2. **Merge Sort**
-Much more efficient than the insertion sort, the Merge Sort is highly efficient in sorting data in Java. Looking at it can be complicated, but it is fairly simple. It dives the array into two different groups, sorts each group, and then puts them together. This is known as **divide and conquer**
-<img src="https://miro.medium.com/max/661/1*7Kox4Bll0Ddvb0td1tiXsg.png" height="200">
-
-3. **Selection Sort**
-Selection sort is fairly simple and similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, replacing the smallest number to the lower element.
-<img src="https://www.w3resource.com/w3r_images/selection-short.png" height="200">
 
