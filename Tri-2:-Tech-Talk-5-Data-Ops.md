@@ -15,6 +15,7 @@
 
 ### Hierarchy of Objects
 Every 'Object' contains a Hierarch.  'Object' itself being the 1st or primordial object of Java.  In DataOps the object 'Generics' was created to serve as an hierarchical basis of all object used in this package.  All other objects in this example extend from 'Generics'.   FYI, under the hood 'Generics' is extended from 'Object'.
+
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/objects.png" height="200">
 
 
