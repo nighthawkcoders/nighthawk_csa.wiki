@@ -19,8 +19,8 @@ Every 'Object' contains a Hierarch.  'Object' itself being the 1st or primordial
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/objects.png" height="200">
 
 
-### Usage of Statics
-Statics are used several times in the Object Hierarchy described above.  Take a few minutes and find where statics are used.  Tell me line(s) of code to present and come up and tell me about usage and purpose (0.1 extra credit if we get applause from audience)
+### Usage of Static, Interface, Implements, Abstract, Overrides
+These key words are used several times in the Object Hierarchy described above.  Take a few minutes and find where they are used.  Tell me line(s) of code to present and come up and tell me about usage and purpose (0.1 extra credit if we get applause from audience, any team that does not participate will receive a -0.1)
 
 
 ### Information about Enums
@@ -41,9 +41,6 @@ Here's a simple example of the usage of an enum:
 1. CB learning. Hack: Add a password generating Class to the package, create Tester and generate 10 passwords for review.  Password is at least 8 characters—the more characters. A mixture of both uppercase and lowercase letters. A mixture of letters and numbers. Inclusion of at least one special character, e.g., ! @ # ? ], do not use < or >.
 1. PBL expertise.  Add data set to the Controller tester.
 1. PBL expertise.  Add to Frontend view.
-
-
-
 
 
 
