@@ -19,6 +19,10 @@ Every 'Object' contains a Hierarch.  'Object' itself being the 1st or primordial
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/objects.png" height="200">
 
 
+### Usage of Statics
+Statics are used several times in the Object Hierarchy described above.  Take a few minutes and find where statics are used.  Tell me line(s) of code to present and come up and tell me about usage and purpose (0.1 extra credit if we get applause from audience)
+
+
 ### Information about Enums
 Enums look confusing but are fairly simple. They are used to declare constants and are frequently used in higher-level Java to avoid errors and improve compile time. They are much more efficient at checking things in if/switch statements. An example of a enum can be whenever we need to utilize any color in Java - we depend on the built-in "Color" class and get a color by calling Color.<COLOR>, for example Color.BLUE. Each color is constant and does not change - it simply holds RGB characteristics that allow Java to use that specific color.
 
