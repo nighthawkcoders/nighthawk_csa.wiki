@@ -20,7 +20,7 @@ Every 'Object' contains a Hierarch.  'Object' itself being the 1st or primordial
 
 
 ### Usage of Static, Interface, Implements, Abstract, Overrides
-These key words are used several times in the Object Hierarchy described above.  Take a few minutes and find where they are used.  Tell me line(s) of code to present and come up and tell me about usage and purpose (0.1 extra credit if we get applause from audience, any team that does not participate will receive a -0.1)
+These key words are used several times in the Object Hierarchy described above.  Take two minutes and find where they are used.  Tell me line(s) of code to present and come up and tell me about usage and purpose (0.1 extra credit if we get applause from audience, any team that does not participate will receive a -0.1)
 
 
 ### Information about Enums
@@ -30,18 +30,15 @@ Here's a simple example of the usage of an enum:
 
 <img src="https://appdividend.com/wp-content/uploads/2019/05/Java-Enum-Tutorial-With-Example-Enumeration-Class-in-Java.png" height="500" width = "500">
 
-### Required.  Pull and/or copy code and run Alphabet, CupCakes, and Animal testers.  
+### Required.  Pull and/or copy code and run Alphabet, CupCakes, and Animal testers (Part of going beyond Warm body).  
 1. Describe important Use Cases in these examples using Static.
 1. Explain default properties of an Enum ... Static?  Public or Private?  Final?
-1. Enumerate some methods of the Object Class, or any Class.
-1. Observe and describe class and object hierarchies when initializing, passing, and casting Objects.
+1. Enumerate some methods of the Object Class, and why they are in any Class.
+1. Observe and describe class and object hierarchies when initializing and passing objects.  
+1. Explain casting Objects, illustrate.
 
-### Extra Credit Challenges.
+### Extra Credit Challenges (Individual .25 grading in Tutorial this week).
 1. Fun. Solve the 3 Musketeer Password: 14*&*41
-1. CB learning. Hack: Add a password generating Class to the package, create Tester and generate 10 passwords for review.  Password is at least 8 characters—the more characters. A mixture of both uppercase and lowercase letters. A mixture of letters and numbers. Inclusion of at least one special character, e.g., ! @ # ? ], do not use < or >.
-1. PBL expertise.  Add data set to the Controller tester.
-1. PBL expertise.  Add to Frontend view.
-
-
+1. CB learning. Hack: Add a new password generating Class that extends Generics to the package, create Tester and generate 10 random passwords.  Each password is at least 8 characters—the more characters. A mixture of both uppercase and lowercase letters. A mixture of letters and numbers. Inclusion of at least one special character, e.g., ! @ # ? ], do not use < or >.
 
 
