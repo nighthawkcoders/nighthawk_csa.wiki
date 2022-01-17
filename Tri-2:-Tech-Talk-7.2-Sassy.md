@@ -75,7 +75,7 @@ $blue: #2541b2;
     padding-right: 24px;
     padding-left: 24px;
 
-    @include tablet { // these will be explained next
+    @include tablet { // @include tablet and @include mobile will be explained next
       grid-template-columns: 1fr;
       height: 100%;
     }
