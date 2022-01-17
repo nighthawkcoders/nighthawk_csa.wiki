@@ -23,8 +23,8 @@
 * Construtor
 * Accessor methods
 * Mutator methods
-* Static variables
-* Static methods
+* Static variables, Class variables
+* Static methods, Class methods
 * this Keyword
 * main method, tester methods
 * Inheritance
