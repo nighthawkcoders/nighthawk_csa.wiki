@@ -55,7 +55,7 @@ $blue: #2541b2;
   z-index: 10;
   position: relative;
 ```
-## Aspect 3: Nested Styling
+### Aspect 3: Nested Styling
 * Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting, animations, etc within that definition.
 * Implementation shown here with the Hero section in my scss:
 ``` scss
