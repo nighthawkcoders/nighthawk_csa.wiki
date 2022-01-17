@@ -32,7 +32,7 @@ sass styles.scss:styles.css --watch
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
 ### Aspect 1: Partials
-* Sass naturally transpiles all the .scss files directly. However, when you want to import a file, you do not need the file to be transpiled directly. Sass has a mechanism for this: If you start the filename with an underscore, Sass will not transpile it. Files named this way are called partials in Sass and they allow you to work in a much more organized space.
+* Sass naturally transpiles all the .scss files directly. However, when you want to import a file, you do not need the file to be transpiled directly. Sass has a mechanism for this: If you start the filename with an underscore, Sass will not transpile it. Files named this way are called partials and they allow you to work in a much more organized space.
 ![dwankawkldnalwdlkwandklawjdklajdlkwajdlajwldjalwd](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
 ### Aspect 2: Defining Colors / Variables
