@@ -60,7 +60,7 @@ $blue: #2541b2;
 * Implementation shown here with the Hero section in my scss:
 ``` scss
 .hero {
-  background-color: $light; // see how the rest of the code is indented within .hero
+  background-color: $light; // see how the rest of the code is indented / nested within .hero
 
   &__container {
     display: grid;
