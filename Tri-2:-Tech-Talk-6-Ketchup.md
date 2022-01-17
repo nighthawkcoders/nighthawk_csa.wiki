@@ -18,6 +18,7 @@
 * do while loop
 * nested loops
 * Big O notation (Hash map, Single loop, Nested Loop)
+* Creating a Class
 * Class Naming Conventions
 * Construtor
 * Accessor methods
@@ -25,6 +26,7 @@
 * Static variables
 * Static methods
 * this Keyword
+* main method, tester methods
 * Inheritance
 * Subclass constructor
 * super Keyword
