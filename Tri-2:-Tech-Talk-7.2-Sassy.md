@@ -36,7 +36,7 @@ sass styles.scss:styles.css --watch
 ![dwankawkldnalwdlkwandklawjdklajdlkwajdlajwldjalwd](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
 ### Aspect 2: Defining Colors / Variables
-* Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it. However, make sure you import the scss color file into the scss file where you are going to use it in.
+* Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a partial and then just reference them with $[color] when you want to use it. However, make sure you import the partial into the scss file where you are going to use it in.
 ``` scss
 $light: #f7f7f7;
 $dark: #222121;
@@ -192,7 +192,7 @@ $blue: #2541b2;
 ```
 ### Aspect 4: Easily Change Formatting Based on Device
 * With the power of scss, you can more easily than ever change the formatting of your site based on which device a person is using.
-* Such can be done by defining the resolutions in a sub file like here:
+* Such can be done by defining the resolutions in a partial like here:
 ``` scss
 @mixin tablet {
   @media screen and (max-width: 768px) {
