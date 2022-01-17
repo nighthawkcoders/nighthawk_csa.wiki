@@ -12,22 +12,23 @@
 * Comparing Strings
 * Comparing Objects
 * for loop, enhanced for loop
-* while loop
-* do while loop
+* while loop versus do while loop
 * nested loops
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Creating a Class, describe Naming Conventions
-* Constructor, describe return vs no return
+* Constructor, describe why there is no return
 * Accessor methods, relationship to getter
-* Mutator methods, relationship to setter, return/no return type
+* Mutator methods, relationship to setter, describe void return type
 * Static variables, Class variables
 * Static methods, Class methods
 * this Keyword
 * main method, tester methods
 * Inheritance, extends
 * Subclass constructor, super Keyword
-* Overriding a method, signature of a method, polymorphism
-* Object hierarchy in inheritance the Object superclass
-* Object superclass toString Method, other methods
-* Abstract Class
-* Abstract Method
+* Overloading a method, same name different parameters
+* Overriding a method, same signature of a method
+* Abstract Class, Method
+* Object superclass methods: toString(), compare(), clone()
+* Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+* Polymorphism: any of overloading, overriding, late binding
+
