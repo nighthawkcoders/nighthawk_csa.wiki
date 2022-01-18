@@ -1,5 +1,12 @@
-### To show FRQ command with some PBL supplements
+### Competency means some or all of the following
+*******************
+1. Wikis, Jekyll, or other illustrations showing experience
+1. Running code from within your project
+1. Correct vocabulary used in explanations
 
+
+### List of tech terms required to show FRQ year-to-date competency
+*******************
 * Casting, specifically for Division
 * Casting, specifically for Truncating or Rounding
 * Wrapper Classes, why wrap int, double
