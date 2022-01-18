@@ -39,3 +39,9 @@
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
 
+### List of tech terms required to show PBL year-to-date competency
+*******************
+* Web API, REST, FETCH, Async, Request, Response
+* CRUD
+
+
