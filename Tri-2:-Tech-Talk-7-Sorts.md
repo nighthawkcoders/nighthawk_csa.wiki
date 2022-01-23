@@ -19,3 +19,6 @@ Much more efficient than the insertion sort, the Merge Sort is highly efficient 
 Selection sort is fairly simple and similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, replacing the smallest number to the lower element.
 
 <img src="https://www.w3resource.com/w3r_images/selection-short.png" height="200">
+
+
+### Challenge, analyze sorting by writing algorithm and determine efficiency through monitoring Time and counting Compares and Swaps.
