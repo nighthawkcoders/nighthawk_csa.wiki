@@ -21,4 +21,4 @@ Selection sort is fairly simple and similar to the insertion sort as it moves fr
 <img src="https://www.w3resource.com/w3r_images/selection-short.png" height="200">
 
 
-### Challenge, analyze sorting by writing algorithm and determine efficiency through monitoring Time and counting Compares and Swaps.
+### Challenge, analyze sorting by writing algorithm(s), then determine efficiency through measuring Time, counting Compares and counting Swaps.
