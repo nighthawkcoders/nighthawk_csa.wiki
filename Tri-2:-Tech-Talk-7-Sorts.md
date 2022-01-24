@@ -22,4 +22,4 @@ Much more efficient than the insertion sort, the Merge Sort is highly efficient 
 
 
 
-### Challenge, analyze sorting by writing algorithm(s), then determine efficiency through measuring Time, counting Compares and counting Swaps.
+### Challenge, analyze sorting by writing algorithm(s), then determine efficiency through measuring Time, counting Compares and counting Swaps.  Determine Big O notation of algorithm.   [Video Support](https://apclassroom.collegeboard.org/8/home?apd=orq8ugre6u&unit=7)
