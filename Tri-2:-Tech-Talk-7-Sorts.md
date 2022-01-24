@@ -1,7 +1,7 @@
 ### Information about Insertion, Merge, & Selection Sort
 For the AP exam, there are three main sort algorithms you will need to know and be able to use fluently: insertion, merge, and selection sort.
 
-1. **Insertion Sort** -- [Sample code that Sorts Objects](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists/CircleQueue.java#L169-L206)
+1. **Insertion Sort** [Lecture on Arrays/ArrayLists](https://apclassroom.collegeboard.org/8/home?apd=dq1xzt1e35&unit=7) -- [Sample code that Sorts Objects](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists/CircleQueue.java#L169-L206)
 
 This is a recursive sort algorithm that sorts elements in an array or list as if we were playing cards. It is one of the simplest sort algorithms. It simply moves from index [0] to index [n-1] recursively.
 Insertion sort is used in this lab utilizing Java's built in class for it, but you will need to know how to utilize it by hand for the AP exam.
@@ -14,7 +14,7 @@ Much more efficient than the insertion sort, the Merge Sort is highly efficient 
 
 <img src="https://miro.medium.com/max/661/1*7Kox4Bll0Ddvb0td1tiXsg.png" height="200">
 
-3. **Selection Sort** [Lecture](https://apclassroom.collegeboard.org/8/home?apd=c764t0gw1z&unit=7)
+3. **Selection Sort** [Lecture on Arrays/ArrayLists](https://apclassroom.collegeboard.org/8/home?apd=c764t0gw1z&unit=7)
 
 Selection sort is fairly simple and similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, replacing the smallest number to the lower element.
 
