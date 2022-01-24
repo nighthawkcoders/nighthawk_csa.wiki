@@ -3,7 +3,7 @@ For the AP exam, there are three main sort algorithms you will need to know and 
 
 1. **Selection Sort** [Lecture on Arrays/ArrayLists](https://apclassroom.collegeboard.org/8/home?apd=c764t0gw1z&unit=7)
 
-Selection sort is fairly simple and similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, replacing the smallest number to the lower element.
+Selection sort is similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, after cycling to the end it swaps the smallest number to the lowest in the round.
 
 <img src="https://www.w3resource.com/w3r_images/selection-short.png" height="200">
 
