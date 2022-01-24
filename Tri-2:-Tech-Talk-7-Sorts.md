@@ -9,14 +9,13 @@ Selection sort is a linear sort algorithm as it moves from index [0] to [n-1]. I
 
 2. **Insertion Sort** [Lecture on Arrays/ArrayLists](https://apclassroom.collegeboard.org/8/home?apd=dq1xzt1e35&unit=7) -- [Sample code that Sorts Objects](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists/CircleQueue.java#L169-L206)
 
-Insertion sort is another linear algorithm that sorts elements from index [0] to index [n-1].
-Insertion sort is used in this lab utilizing Java's built in class for it, but you will need to know how to utilize it by hand for the AP exam.
+Insertion sort is another linear algorithm that sorts elements from index [0] to index [n-1].  In the inner loop of this algorithm, it find the gap, insertion point for the next item and inserts it.  Each inner loop leave the list partially sorted according to outer loops index.
 
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/insertion_sort-recursion.png" height="200">
 
 3. **Merge Sort** [Algorithm part 1](https://apclassroom.collegeboard.org/8/home?apd=14ybgme7em&unit=10), [Algorithm part 2](https://apclassroom.collegeboard.org/8/home?apd=yrqb7lfza1&unit=10)
 
-Much more efficient than the insertion sort, the Merge Sort is highly efficient in sorting data in Java. Looking at it can be complicated, but it is fairly simple. It dives the array into two different groups, sorts each group, and then puts them together. This is known as **divide and conquer**
+This algorithm uses a divide and conquer algorithm, versus linear algorithm of insertion or selection sort.  Looking at it can be complicated, but it is more simple than it looks. It divides the array into two different groups recursively, sorts each group, and then puts the split groups together in sort order.  
 
 <img src="https://miro.medium.com/max/661/1*7Kox4Bll0Ddvb0td1tiXsg.png" height="200">
 
