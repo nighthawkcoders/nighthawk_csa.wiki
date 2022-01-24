@@ -3,13 +3,13 @@ For the AP exam, there are three main sort algorithms you will need to know and 
 
 1. **Selection Sort** [Lecture on Arrays/ArrayLists](https://apclassroom.collegeboard.org/8/home?apd=c764t0gw1z&unit=7)
 
-Selection sort is similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, after cycling to the end it swaps the smallest number to the lowest in the round.
+Selection sort is a linear sort algorithm as it moves from index [0] to [n-1]. In an inner loop it in a second linear loop that compares two elements (like seen in the visual below) and notes which is smallest, after cycling to the end it swaps the smallest number to the lowest in the round.
 
 <img src="https://www.w3resource.com/w3r_images/selection-short.png" height="200">
 
 2. **Insertion Sort** [Lecture on Arrays/ArrayLists](https://apclassroom.collegeboard.org/8/home?apd=dq1xzt1e35&unit=7) -- [Sample code that Sorts Objects](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists/CircleQueue.java#L169-L206)
 
-This is a recursive sort algorithm that sorts elements in an array or list as if we were playing cards. It is one of the simplest sort algorithms. It simply moves from index [0] to index [n-1] recursively.
+Insertion sort is another linear algorithm that sorts elements from index [0] to index [n-1].
 Insertion sort is used in this lab utilizing Java's built in class for it, but you will need to know how to utilize it by hand for the AP exam.
 
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/insertion_sort-recursion.png" height="200">
