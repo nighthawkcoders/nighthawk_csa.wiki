@@ -15,7 +15,7 @@ Insertion sort is another linear algorithm that sorts elements from index [0] to
 
 3. **Merge Sort** [Algorithm part 1](https://apclassroom.collegeboard.org/8/home?apd=14ybgme7em&unit=10), [Algorithm part 2](https://apclassroom.collegeboard.org/8/home?apd=yrqb7lfza1&unit=10)
 
-This algorithm uses a divide and conquer algorithm, versus linear algorithm of insertion or selection sort.  Looking at it can be complicated, but it is more simple than it looks. It divides the array into two different groups recursively, until it gets only two to compare, swaps if necessary.   Then it pops out of the recursion, observe the cascading and then the inverted assembly in illustration, after pop it puts each split group back together through a sorted comparison.  
+This algorithm uses a divide and conquer algorithm, versus linear algorithm of insertion or selection sort.  Looking at it can be complicated, but it is more simple than it looks. It divides the array into two different groups recursively, until it gets only two to compare, swaps if necessary.   Then it pops out of the recursion, observe the cascading and then the inverted assembly in illustration, after pop it puts each split group back together using a sorted comparison.  
 
 <img src="https://miro.medium.com/max/661/1*7Kox4Bll0Ddvb0td1tiXsg.png" height="200">
 
