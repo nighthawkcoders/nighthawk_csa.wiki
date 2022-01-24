@@ -14,7 +14,7 @@ Much more efficient than the insertion sort, the Merge Sort is highly efficient 
 
 <img src="https://miro.medium.com/max/661/1*7Kox4Bll0Ddvb0td1tiXsg.png" height="200">
 
-3. **Selection Sort**
+3. **Selection Sort** [Lecture](https://apclassroom.collegeboard.org/8/home?apd=c764t0gw1z&unit=7)
 
 Selection sort is fairly simple and similar to the insertion sort as it moves from index [0] to [n-1]. It compares two elements (like seen in the visual below) and notes which is smallest, replacing the smallest number to the lower element.
 
