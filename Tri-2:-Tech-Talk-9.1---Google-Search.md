@@ -24,7 +24,7 @@
 <details>
 <summary> Add HTML the NavBar  </summary>
 
-```html
+```
 <div class="px-3">
  <input id="search" type="search" placeholder="Search" aria-label="Search">
 </div>
@@ -43,7 +43,7 @@ Overview
 1. Open new table and display variables 
 
 Full code
-```javascript
+```
 const search = document.getElementById('search');
 const google = 'https://www.google.com/search?q=site%3A+';
 const site = 'https://nighthawkcodingsociety.com';
