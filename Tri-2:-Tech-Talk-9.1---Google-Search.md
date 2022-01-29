@@ -23,59 +23,44 @@
 
 # Step 1 HTML
 <details>
-<summary> Creating The Search Bar  </summary>
+<summary> Add HTML the NavBar  </summary>
 
-- ```<form>``` - Form element is for the user input
-- ```<input>``` - We will set the input type to search
-- ```<button>``` - button will submit the form and start the search
-
-
-```
-<form id="form"> 
-  <input type="search" id="query" name="q" placeholder="Search...">
-  <button>Search</button>
-</form>
-```
-
+```html
+<div class="px-3">
+ <input id="search" type="search" placeholder="Search" aria-label="Search">
+</div>
+'''
 
 </details>
 
 
-# Step 2 Java Script: Creating Java Script Function And Executing The Function
+# Step 2 Java Script: Creating Java Script Function to Support Search Query
 <details>
-<summary> Setting JS variables </summary>
+<summary> Add JavaScript to NavBar script </summary>
 
-
-- ```const f and const q``` are being set as variables to form and search input box (query).
-- ```const google and const site``` creating the google and site variables to the google search engine and your specific website. 
+Overview
+1. Add a function that executes when button pressed in Search, event listner
+1. In the function variables that are query value in the search
+1. Open new table and display variables 
 
 Full code
-
-```
-const f = document.getElementById('form');
-const q = document.getElementById('query');
+```javascript
+const search = document.getElementById('search');
 const google = 'https://www.google.com/search?q=site%3A+';
 const site = 'https://nighthawkcodingsociety.com';
-```
-</details>
 
-<details>
-<summary> Search Function </summary>
-
-- ```const url = google + site + '+' + q.value;``` - Combines variables that were set with the query value in the search
-- ```const win = window.open(url, '_blank');```- opens a new tab to search  
-- ```f.addEventListener('submit', submitted);```- executes function when button is pressed
-
-Full code
-```
 function submitted(event) {
-  event.preventDefault();
-  const url = google + site + '+' + q.value;
-  const win = window.open(url, '_blank');
-  win.focus();
+  if (event.key === 'Enter') {
+     event.preventDefault();
+     const url = google
+                 + site
+                 + '+'
+                 + search.value;
+                 const win = window.open(url, '_blank');
+                 win.focus();
+  }
 }
-
-f.addEventListener('submit', submitted);
+search.addEventListener('keypress', submitted);
 ```
 
 </details>
