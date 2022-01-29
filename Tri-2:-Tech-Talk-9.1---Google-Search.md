@@ -24,7 +24,11 @@
 <details>
 <summary> Add HTML the NavBar  </summary>
 
-```
+Explanation of Code
+1. Add input to capture search term
+1. Add id="search" for JavaScript event
+
+```html
 <div class="px-3">
  <input id="search" type="search" placeholder="Search" aria-label="Search">
 </div>
@@ -37,13 +41,13 @@
 <details>
 <summary> Add JavaScript to NavBar script </summary>
 
-Overview
-1. Add a function that executes when button pressed in Search, event listner
-1. In the function variables that are query value in the search
-1. Open new table and display variables 
+Explanation of Code
+1. Add a function that executes when button pressed in Search, only do search when 'Enter' is pressed
+1. Setup a query by concatenating variables to support Google filtering
+1. This implementation opens a new browser tab that displays the results
 
 Full code
-```
+```javascript
 const search = document.getElementById('search');
 const google = 'https://www.google.com/search?q=site%3A+';
 const site = 'https://nighthawkcodingsociety.com';
