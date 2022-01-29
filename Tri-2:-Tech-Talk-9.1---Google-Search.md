@@ -37,7 +37,7 @@ Explanation of Code
 </details>
 
 
-# Step 2 Java Script: Creating Java Script Function to Support Search Query
+# Step 2 JavaScript
 <details>
 <summary> Add JavaScript to NavBar script </summary>
 
