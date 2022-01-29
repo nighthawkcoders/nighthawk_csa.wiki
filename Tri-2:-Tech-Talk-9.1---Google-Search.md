@@ -28,7 +28,7 @@
 <div class="px-3">
  <input id="search" type="search" placeholder="Search" aria-label="Search">
 </div>
-'''
+```
 
 </details>
 
