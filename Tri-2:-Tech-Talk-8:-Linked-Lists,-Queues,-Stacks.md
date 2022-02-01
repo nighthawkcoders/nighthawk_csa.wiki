@@ -111,4 +111,35 @@ public class Stack
         lifo = null;
     }
 ```
+...
+```java
+/**
+     *  Inserts a new object at the top of this Stack,
+     *
+     * @param  value  is the database to be inserted at the top of the Stack.
+     */
+    public void push(Object value)
+    {
+        // note the order that things happen:
+        // the new object becomes current and gets a value
+        // current lifo is parameter, it is assigned as previous node in lifo
+        lifo = new LinkedList(value, lifo);
+    }
+
+    /**
+     *  Removes the top element in the Stack.  Garbage collection should destroy this element when needed.
+     *
+     */
+    public Object pop()
+    {
+        Object value = null;
+
+        if (lifo != null) {
+            value = lifo.getObject();
+            lifo = lifo.getPrevious();
+        }
+
+        return value;
+    }
+```
 
