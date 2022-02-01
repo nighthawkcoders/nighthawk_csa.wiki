@@ -58,6 +58,32 @@ public class CircleQueue
 }
 ```
 
+```java
+    /**
+     *  Add a new object at the end of the Queue,
+     *
+     * @param  opaqueObject  is the database to be inserted in the Queue object.
+     */
+    public void add(Object opaqueObject)
+    {
+        // add new object to end of Queue
+        // set opaqueObject
+        // build previous link of tail (as current)
+        tailNode = new LinkedList(opaqueObject, currentNode);
+
+        // build next link of current (as tail)
+        if (currentNode != null)
+            currentNode.setNextNode(tailNode);
+
+        // after links are established current eq tail
+        currentNode = tailNode;
+
+        // head eq tail on 1st element only
+        if (headNode == null) {
+            headNode = tailNode;
+        }
+    }
+```
 
 ## Stacks. This is like a stack of plates, Last In First Out (LIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/stack.png" height="200">
