@@ -1,1 +1,12 @@
-Coming Soon
+# Data Structures
+Author: John Mortensen
+Resources: [Linked Lists, Queues, Stacks](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists)
+Summary:  Data Structures conversations often begin with Arrays.  College Board units discuss Arrays, ArrayLists, and 2 Dimensional Arrays.  The next primary Data Structure discussed in Computer Science is Linked Lists. which are the building blocks for Stacks and Queues.
+
+## Linked Lists
+
+## Queues
+### This is like a line at the grocery store, First In First Out (FIFO).
+
+## Stacks
+### This is like a stack of plates, Last In First Out (LIFO).
