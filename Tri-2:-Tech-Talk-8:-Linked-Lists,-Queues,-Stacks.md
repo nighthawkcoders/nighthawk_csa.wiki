@@ -4,7 +4,7 @@ Resources: [Linked Lists, Queues, Stacks](https://github.com/nighthawkcoders/nig
 Summary:  Data Structures conversations often begin with Arrays.  College Board units discuss Arrays, ArrayLists, and 2 Dimensional Arrays.  The next primary Data Structure discussed in Computer Science is Linked Lists. which are the building blocks for Stacks and Queues.
 
 ## Linked Lists
-<img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
+<img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/linkedlist.png" height="200">
 
 - Linked list are a way of keeping and managing a list of Objects
 - ABCD have Data and Next pointer, these are part of the Linked List Object
