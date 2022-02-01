@@ -5,6 +5,7 @@ Summary:  Data Structures conversations often begin with Arrays.  College Board 
 
 ## Linked Lists
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
+
 - Linked list are a way of keeping and managing a list of Objects
 - ABCD have Data and Next pointer, these are part of the Linked List Object
 - E is illustrative of inserting a new Object to the end of the Linked List
