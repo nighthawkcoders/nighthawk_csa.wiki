@@ -5,8 +5,8 @@ Summary:  Data Structures conversations often begin with Arrays.  College Board 
 
 ## Linked Lists
 
-## Queues
-### This is like a line at the grocery store, First In First Out (FIFO).
+## Queues.  This is like a line at the grocery store, First In First Out (FIFO).
+<img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
 
-## Stacks
-### This is like a stack of plates, Last In First Out (LIFO).
+## Stacks. This is like a stack of plates, Last In First Out (LIFO).
+<img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/stack.png" height="200">
