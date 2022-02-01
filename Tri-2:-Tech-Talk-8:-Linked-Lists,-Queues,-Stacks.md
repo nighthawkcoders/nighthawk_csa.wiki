@@ -92,3 +92,23 @@ public class CircleQueue
 
 - Stacks can be built using Linked List Objects
 - A Stack requires keeping track of Last Item inserted to support Push entry and Pop extraction (lifo node)
+
+```java
+/**
+ *  Implementation of Stack, using LinkedList
+ *
+ */
+public class Stack
+{
+    private LinkedList lifo;  // last in first out Object of stack
+
+    /**
+     *  Constructor for the SinglyLinkedList object
+     *  Generates an empty list.
+     */
+    public Stack()
+    {
+        lifo = null;
+    }
+```
+
