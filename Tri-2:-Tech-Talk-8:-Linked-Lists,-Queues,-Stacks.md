@@ -11,6 +11,32 @@ Summary:  Data Structures conversations often begin with Arrays.  College Board 
 - E is illustrative of inserting a new Object
 - tmp illustrates accessing the Data from the D Object
 
+```java
+/**
+ *  Implementation of a Linked List with an Object;  forward and backward links point to adjacent Nodes.
+ *
+ */
+public class LinkedList
+{
+    private Object opaqueObject;
+    private LinkedList prevNode;
+    private LinkedList nextNode;
+
+    /**
+     *  Constructs a new element with object objValue,
+     *  followed by object address
+     *
+     * @param  opaqueObject  Address of Object
+     */
+    public LinkedList(Object opaqueObject, LinkedList node)
+    {
+        this.setObject(opaqueObject);
+        this.setPrevNode(node);
+        this.setNextNode(null);
+    }
+}
+```
+
 ## Queues.  This is like a line at the grocery store, First In First Out (FIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
 
