@@ -1,7 +1,7 @@
 # Data Structures
-Author: John Mortensen
-Resources: [Linked Lists, Queues, Stacks](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists)
-Summary:  Data Structures conversations often begin with Arrays.  College Board units discuss Arrays, ArrayLists, and 2 Dimensional Arrays.  The next primary Data Structure discussed in Computer Science is Linked Lists. which are the building blocks for Stacks and Queues.
+- Objective:  Visualize and Conceptually Understand key data structures used in Computer Science
+- Resources: [Linked Lists, Queues, Stacks](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists)
+- Summary:  Data Structures conversations often begin with Arrays.  College Board units discuss Arrays, ArrayLists, and 2 -Dimensional Arrays.  The next primary Data Structure discussed in Computer Science is Linked Lists. which are the building blocks for Stacks and Queues.
 
 ## Linked Lists
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/linkedlist.png" height="200">
