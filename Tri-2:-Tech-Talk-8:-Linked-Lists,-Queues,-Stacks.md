@@ -45,6 +45,19 @@ public class LinkedList
 - A Queue requires keeping track of the Back for enqueue entry (tail node)
 - A Queue requires keeping track of the Current node for iteration (current node)
 
+```java
+/**
+ *  Key nodes in a Queue.
+ *
+ */
+public class CircleQueue
+{
+    private LinkedList headNode;			// 1st element in Queue
+    private LinkedList tailNode;			// Last element in Queue
+    private LinkedList currentNode;
+}
+```
+
 
 ## Stacks. This is like a stack of plates, Last In First Out (LIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/stack.png" height="200">
