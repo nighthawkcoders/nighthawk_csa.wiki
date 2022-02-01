@@ -37,6 +37,37 @@ public class LinkedList
 
 ```
 ...
+```java
+/**
+     *  Setter for opaqueObjecg in LinkedList object
+     *
+     * @param  opaqueObject  Address of Object
+     */
+    public void setObject(Object opaqueObject)
+    {
+        this.opaqueObject = opaqueObject;
+    }
+
+    /**
+     *  Setter for prevNode in LinkedList object
+     *
+     * @param node     A LinkedList object that is prevNode to current Object
+     */
+    public void setPrevNode(LinkedList node)
+    {
+        this.prevNode = node;
+    }
+
+    /**
+     *  Setter for nextNode in LinkedList object
+     *
+     * @param node     A LinkedList object that is nextNode to current Object
+     */
+    public void setNextNode(LinkedList node)
+    {
+        this.nextNode = node;
+    }
+```
 
 ## Queues.  This is like a line at the grocery store, First In First Out (FIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
