@@ -14,12 +14,14 @@ Summary:  Data Structures conversations often begin with Arrays.  College Board 
 ## Queues.  This is like a line at the grocery store, First In First Out (FIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
 
-- Queues can be built by extending Linked List
-- A Queue requires keeping track of First In for dequeue extraction
-- A Queue requires keeping track of the Back for enqueue entry
+- Queues can be built using Linked List Objects
+- A Queue requires keeping track of First In for dequeue extraction (head node)
+- A Queue requires keeping track of the Back for enqueue entry (tail node)
+- A Queue requires keeping track of the Current node for iteration (current node)
+
 
 ## Stacks. This is like a stack of plates, Last In First Out (LIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/stack.png" height="200">
 
-- Stacks can be built by extending Linked List
-- A Stack requires keeping track of Last Item inserted to support Push entry and Pop extraction
+- Stacks can be built using Linked List Objects
+- A Stack requires keeping track of Last Item inserted to support Push entry and Pop extraction (lifo node)
