@@ -34,8 +34,9 @@ public class LinkedList
         this.setPrevNode(node);
         this.setNextNode(null);
     }
-}
+
 ```
+...
 
 ## Queues.  This is like a line at the grocery store, First In First Out (FIFO).
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/queue.png" height="200">
@@ -55,8 +56,9 @@ public class CircleQueue
     private LinkedList headNode;			// 1st element in Queue
     private LinkedList tailNode;			// Last element in Queue
     private LinkedList currentNode;
-}
+
 ```
+...
 
 ```java
     /**
