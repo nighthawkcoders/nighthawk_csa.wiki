@@ -1,7 +1,7 @@
 # Data Structures
 - Objective:  Visualize and Conceptually Understand key data structures used in Computer Science
 - Resources: [Linked Lists, Queues, Stacks](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/DataOps/LinkedLists)
-- Summary:  Data Structures conversations often begin with Arrays.  College Board units discuss Arrays, ArrayLists, and 2 -Dimensional Arrays.  The next primary Data Structure discussed in Computer Science is Linked Lists. which are the building blocks for Stacks and Queues.
+- Summary:  Often "Data Structures" conversations begin with Arrays, which are built into most Computer Programming Languages.  College Board has Units 6-8 which discuss Arrays, ArrayLists, and 2-Dimensional Arrays.  Data Structures conversation continue with the discussions of Linked Lists.  There is an implementation built into Java, but the Teacher is providing an implementation to help you visualize this Data Structure internally.  Stacks and Queues can be built on top of Linked Lists and this implementation and code examples show LinkedList used as nodes in these Data Structures.
 
 ## Linked Lists
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/linkedlist.png" height="200">
@@ -18,7 +18,7 @@
  */
 public class LinkedList
 {
-    private Object opaqueObject;
+    private Object opaqueObject;  // opaqueObject means specific type is not known, as LinkedList are not specific to a data type
     private LinkedList prevNode;
     private LinkedList nextNode;
 
