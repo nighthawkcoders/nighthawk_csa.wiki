@@ -3,7 +3,7 @@
 - [Navigation Bar Code4](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/fragments/nav.html)
 
 ## Purpose:
-- This wiki page will contain step-by-step directions that will enable the reader to create a search function that uses the google search engine to look up their deployed project online.  
+- This wiki page will contain step-by-step directions that will enable the reader to create a search function that uses the google search engine to search text on their deployed project.  
 
 # Step 1 HTML
 <details>
