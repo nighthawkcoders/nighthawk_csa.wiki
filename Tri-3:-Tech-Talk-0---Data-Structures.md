@@ -128,10 +128,9 @@ public class IntByReference {
 ```
 
 2. Write a Java program to print a 3x3 formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.      
-Here is a 2D Array, write code to perform iteration.  
+Here is a 2D Array, write code to perform output as shown.  
 
 ```java
-// matrix class is used to store and format the output of a matrix
 public class Matrix {
     private final int[][] matrix;
 
@@ -169,6 +168,20 @@ public class Matrix {
 }
 ```
 
+Output of matrix print
+```text
+Keypad:
+1 2 3 
+4 5 6 
+7 8 9 
+  0   
+
+Numbers Systems:
+0 1 
+0 1 2 3 4 5 6 7 8 9 
+0 1 2 3 4 5 6 7 8 9 a b c d e f 
+
+```
 
 ### Be ready for more code code code :-)
 
