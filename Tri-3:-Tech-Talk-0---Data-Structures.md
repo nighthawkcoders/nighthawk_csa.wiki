@@ -170,12 +170,12 @@ public class Main {   //Everything in Java is inside a class, Squigs, Squigalies
                 break;
             case 2:
                 //Run Printy main method with null parameter
-                // Printy.main(null);
+                Printy.main(null);
                 break;
             case 3:
                 //Using a Class: AP CSA Unit 2
                 //Run MonkeyLoop() constructor and run a method from temporary object, defined in class
-                // new MonkeyLoop().printPoem();
+                new MonkeyLoop().printPoem();
                 break;
             case 4:
                 //Using a Class: AP CSA Unit 2
