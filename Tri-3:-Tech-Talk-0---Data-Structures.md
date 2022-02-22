@@ -100,9 +100,15 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 
 
 ### #Do these exercises now, as individuals.  You will be building a "Data Structures Project".  You may consult with this as pairs, but everyone will have their own GitHub repository.  You can add it to replit and may want to follow menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
-1. Write a Java Class and Method to swap two numbers.  Here is some starter code... 
+1. Write a Java Class and Method to swap two numbers.  Pass-by-Value and Pass-by Reference are two key concepts when writing code.  Here is some starter code on creating a class so I can change values by reference... 
 
 ```java
+public class IntByReference {
+    private int value;
+
+    // lots of class code needs to be written here
+
+    // static method that enables me to see numbers swapped by reference (before, after)
     public static void swapper(int n0, int n1) {
         IntByReference a = new IntByReference(n0);
         IntByReference b = new IntByReference(n1);
@@ -112,15 +118,18 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
         System.out.println();
     }
 
+    // static main method that provides some simple test cases
     public static void main(String[] ags) {
         IntByReference.swapper(21, 16);
         IntByReference.swapper(16, 21);
         IntByReference.swapper(16, -1);
     }
+}
 ```
 
-2. Write a python program to print a 3x3 formatted matrix as shown below, using lists and nested loops.      
-Make note of 2d array, loop/iteration and zero based counting.  
+2. Write a Java program to print a 3x3 formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.      
+Here is a 2D Array, write code to perform iteration.  
+
 matrix =  [ [1,2,3],[4,5,6],[7,8,9] ]
 #write a function to output the formatted matrix :  
 1  2  3  
