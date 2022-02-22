@@ -8,9 +8,9 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 ## Challenges
 * Key learning 1: Become familiar with Linked List, Circle Queues, and Stacks.  
 * Key learning 2: Become familiar with Adding and Ordering nodes in these structures.   
-* Advanced Key learning 3:  Implement [Java Generic <T> and the Java Iterable interface](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
+* Advanced Key learning 3:  Implement [Java Generic T and the Java Iterable interface](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
 
-1. Challenge #1, Build a stack and use it to reverse a Queue.  Hint, [Stack without Generice <T> and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
+1. Challenge #1, Build a stack and use it to reverse a Queue.  Hint, [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
 ```text
 // Place elements into Queue
 (Head) 1 -> 2 -> 3 -> nil
