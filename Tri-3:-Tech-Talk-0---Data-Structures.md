@@ -3,11 +3,12 @@
 ## Tri3 is a Data Structures class. 
 
 In APCSA 1-2, in the first two Tris, we focused on CB Unit 1-10. Here they are and weights on testing ...
+
 <img src="https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/static/images/csaweights.png" height="400">
 
-
 ### What is Data Structures?
-A data structure is a method of organizing data. Think of a variable holding a single integer value(ex: x=4) or sequences of numbers(ex: nums=[1,2,3]) or tables of data, or databases: these are all well-defined data structures. Data Structures and organizing data will require students to become more algorithmic in coding.   
+A data structure is a method of organizing data. Think of a variable holding a single integer value(ex: int n=4;) or sequences of numbers(ex: int[] nums=new int[]{ 1,2,3 };) or tables of data, or databases: these are all well-defined data structures. Data Structures and organizing data will require students to become more algorithmic in coding.
+   
 ![DS](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/DataStrucs.jpg)  
 
 ## Data Structures and Algorithms are a critical part of computer science education.  
