@@ -10,6 +10,27 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 * Key learning 2: Become familiar with Adding and Ordering nodes in these structures.   
 * Advanced Key learning 3:  Implement [Java Generic <T> and the Java Iterable interface](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
 
+1. Challenge #1, reverse order
+```text
+// Place elements into Queue
+1 -> 2 -> 3 -> nil
+
+// Reverse order of elements
+3 -> 2 -> 1 -> nil
+
+// Print out the following:
+3
+2
+1
+```
+1. Challenge #2, Insert element
+```text
+// Before
+1 -> 2 -> 4 -> nil
+
+1 -> 2 -> 3 -> 4 nil
+// After
+```
 
 
 Below is a Queue and a Linked List implementation.  Unlike former code shared this contains implementation of a REAL Java Generic <T> and implements Iterable to support Java ForEach (enhanced For) loops.
