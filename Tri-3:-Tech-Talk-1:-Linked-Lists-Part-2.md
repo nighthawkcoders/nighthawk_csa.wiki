@@ -3,12 +3,13 @@
 ## Linked Lists
 Formerly, in class we have held hands and discussed Linked Lists (LL).  We went over concepts in a [Tri 2 Linked Lists TT](https://github.com/nighthawkcoders/nighthawk_csa/wiki/Tri-2:-Tech-Talk-8:-Linked-Lists,-Queues,-Stacks).  Please use this as a review.
 
-As stated then "Data Structures" conversations usually begin with Arrays, which are built into most Computer Programming Languages. College Board has Units 6-8 which discuss Arrays, ArrayLists, and 2-Dimensional Arrays.  Most Data Structures conversations continue with the discussions of **Linked Lists** which are the foundation for **Stacks** and **Queues**.  
+As stated, most "Data Structures" conversations usually begin with Arrays, which are built into most Computer Programming Languages. College Board has Units 6-8 which discuss Arrays, ArrayLists, and 2-Dimensional Arrays.  Most Data Structures conversations continue with the discussions of **Linked Lists** which are the foundation for **Stacks** and **Queues**.  This TT is about building your own data structures.
 
 ## Challenges
+
 * Key learning 1: Become familiar with Linked List, Circle Queues, and Stacks.  
-* Key learning 2: Become familiar with Adding and Ordering nodes in these structures.   
-* Advanced Key learning 3:  Implement [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
+* Key learning 2: Become familiar with managing data (aka nodes) in these structures.   
+* Advanced Key learning 3:  Implement Generic data and ForEach loop support, similar to Arrays and ArrayLists.  Here is sample [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).  FYI, Linked List and Queue implementations provided below.
 
 1. Challenge #1, Build a stack and use it to reverse a Queue.  Hint, [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
 ```text
