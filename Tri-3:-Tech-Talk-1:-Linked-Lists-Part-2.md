@@ -10,7 +10,10 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 * Key learning 2: Become familiar with Adding and Ordering nodes in these structures.   
 * Advanced Key learning 3:  Implement [Java Generic <T> and the Java Iterable interface](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
 
-Here is a Queue implementation...
+
+
+Below is a Queue and a Linked List implementation.  Unlike former code shared this contains implementation of a REAL Java Generic <T> and implements Iterable to support Java ForEach (enhanced For) loops.
+
 ```java
 package com.nighthawk.csa.utility.LinkedLists2;
 
@@ -110,3 +113,104 @@ class Main {
     }
 }
 ``` 
+
+```java
+package com.nighthawk.csa.utility.LinkedLists2;
+/**
+ *  Implementation of a Double Linked List;  forward and backward links point to adjacent Nodes.
+ *
+ */
+
+public class LinkedList<T>
+{
+    private T data;
+    private LinkedList<T> prevNode, nextNode;
+
+    /**
+     *  Constructs a new element
+     *
+     * @param  data, data of object
+     * @param  node, previous node
+     */
+    public LinkedList(T data, LinkedList<T> node)
+    {
+        this.setData(data);
+        this.setPrevNode(node);
+        this.setNextNode(null);
+    }
+
+    /**
+     *  Clone an object,
+     *
+     * @param  node  object to clone
+     */
+    public LinkedList(LinkedList<T> node)
+    {
+        this.setData(node.data);
+        this.setPrevNode(node.prevNode);
+        this.setNextNode(node.nextNode);
+    }
+
+    /**
+     *  Setter for T data in DoubleLinkedNode object
+     *
+     * @param  data, update data of object
+     */
+    public void setData(T data)
+    {
+        this.data = data;
+    }
+
+    /**
+     *  Returns T data for this element
+     *
+     * @return  data associated with object
+     */
+    public T getData()
+    {
+        return this.data;
+    }
+
+    /**
+     *  Setter for prevNode in DoubleLinkedNode object
+     *
+     * @param node, prevNode to current Object
+     */
+    public void setPrevNode(LinkedList<T> node)
+    {
+        this.prevNode = node;
+    }
+
+    /**
+     *  Setter for nextNode in DoubleLinkedNode object
+     *
+     * @param node, nextNode to current Object
+     */
+    public void setNextNode(LinkedList<T> node)
+    {
+        this.nextNode = node;
+    }
+
+
+    /**
+     *  Returns reference to previous object in list
+     *
+     * @return  the previous object in the list
+     */
+    public LinkedList<T> getPrevious()
+    {
+        return this.prevNode;
+    }
+
+    /**
+     *  Returns reference to next object in list
+     *
+     * @return  the next object in the list
+     */
+    public LinkedList<T> getNext()
+    {
+        return this.nextNode;
+    }
+
+}
+```
