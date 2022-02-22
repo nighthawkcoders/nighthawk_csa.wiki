@@ -73,7 +73,7 @@ private final Map<String, Integer> OPERATORS = new HashMap<>();
 ```
 
 * Algorithms always accompany data structures  
-For example, Algorithm for the Fibonacci sequence: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Java recursion to go limit value is reached, each step it is adding to the data
+For example, Algorithm for the Fibonacci sequence: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Java recursion to go until limit value is reached, each step it is adding to the data
 structure.
 
 Fibonacci initialization algorithm
