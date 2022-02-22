@@ -127,6 +127,18 @@ public class IntByReference {
 }
 ```
 
+Output of swapper print
+```java
+Before: 21 16
+After: 16 21
+
+Before: 16 21
+After: 16 21
+
+Before: 16 -1
+After: -1 16
+```
+
 2. Write a Java program to print a 3x3 formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.      
 Here is a 2D Array, write code to perform output as shown.  
 
