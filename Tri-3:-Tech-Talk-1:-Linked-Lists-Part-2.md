@@ -23,7 +23,7 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 // Print out the following:
 3 2 1
 ```
-2. Challenge #2, Insert and Remove element
+2. Challenge #2, Insert and Remove element from Queue
 ```text
 // Before
 1 -> 2 -> 4 -> nil
