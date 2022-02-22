@@ -1,6 +1,6 @@
-# "Data Structures as a class was put in place to have students go beyond CB and become algorithmic ready College or beyond"
+# "Data Structures 2, extends AP CSA 1-2 to 3 trimesters
 
-## Tri3 is a Data Structures class. 
+## This class was put in place to have students become AP test ready, Algorithmic ready, and prepare for College or beyond"
 
 In APCSA 1-2, in the first two Tris, we focused on CB Unit 1-10. Here they are and weights on testing ...
 
