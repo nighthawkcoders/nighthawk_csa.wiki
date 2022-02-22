@@ -99,7 +99,8 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 ```
 
 
-### #Do these exercises now, as individuals.  You will be building a "Data Structures Project".  You may consult with this as pairs, but everyone will have their own GitHub repository.  You can add it to replit and may want to follow menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
+### Do these exercises now, as individuals.  In Tri3, you will be building a "Data Structures Project".  You may consult with this as pairs, but everyone will have their own GitHub repository.  You can add it to replit and may want to follow a menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
+
 1. Write a Java Class and Method to swap two numbers.  Pass-by-Value and Pass-by Reference are two key concepts when writing code.  Here is some starter code on creating a class so I can change values by reference... 
 
 ```java
