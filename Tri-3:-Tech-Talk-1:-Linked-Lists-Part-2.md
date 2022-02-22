@@ -23,7 +23,7 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 2
 1
 ```
-1. Challenge #2, Insert element
+2. Challenge #2, Insert element
 ```text
 // Before
 1 -> 2 -> 4 -> nil
