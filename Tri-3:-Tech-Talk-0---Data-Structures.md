@@ -99,22 +99,22 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 ```
 
 
-### Do these exercises now, as individuals.  In Tri3, you will be building a "Data Structures Project".  You may consult with this as pairs or study groups, but everyone will have their own GitHub repository.  You can add it to replit and may want to follow a menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
+### Do these exercises now, as individuals.  In Tri3, you will be building a "Data Structures Project".  You may consult with this as pairs or study groups, but everyone will have their own GitHub repository.  You can add it to Replit and may want to follow a menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
 
-1. Write a Java Class and Method to swap two numbers.  Pass-by-Value and Pass-by Reference are two key concepts when writing code.  Here is some starter code on creating a class so I can change values by reference... 
+1. Write a Java Class and Method to swap two numbers.  Key learning 1: Pass-by-Value and Pass-by Reference are two key concepts when passing parameters through code.  Key learning 2: Swap is a fundamental concept when sorting data.  Key learning 3: start working with toString method, this method is used to represent data in Class using a formatted String.  Here is some starter code on creating a Class to swap values by reference by creating you own data type... 
 
 ```java
 public class IntByReference {
     private int value;
 
-    // lots of class code needs to be written here
+    // Hack: create IntByReference, swapToLowHighOrder and toString methods
 
     // static method that enables me to see numbers swapped by reference (before, after)
     public static void swapper(int n0, int n1) {
         IntByReference a = new IntByReference(n0);
         IntByReference b = new IntByReference(n1);
         System.out.println("Before: " + a + " " + b);
-        a.swapLowHigh(b);  // conditionally build swap method to change values of a, b
+        a.swapToLowHighOrder(b);  // conditionally build swap method to change values of a, b
         System.out.println("After: " + a + " " + b);
         System.out.println();
     }
@@ -140,8 +140,7 @@ Before: 16 -1
 After: -1 16
 ```
 
-2. Write a Java program to print a 3x3 formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.      
-Here is a 2D Array, write code to perform output as shown.  
+2. Write a Java program to print a 3x3 formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.  Key learning 1: use the toString method to format and output String, using toString is a common way to see the data inside and object.  Key learning 2: college board requires familiarity with 2D-arrays, accessing cells using nested for loops is standard way to extract data from a matrix.  Here is a 2D Array, write code to perform output as shown.  
 
 ```java
 public class Matrix {
@@ -152,7 +151,7 @@ public class Matrix {
         this.matrix = matrix;
     }
 
-    // nested for loops to format output of a matrix
+    // Hack: create toString method using nested for loops to format output of a matrix
     
 
     // declare and initialize a matrix for a keypad
