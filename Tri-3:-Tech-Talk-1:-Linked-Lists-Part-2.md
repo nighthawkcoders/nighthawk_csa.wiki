@@ -10,26 +10,31 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 * Key learning 2: Become familiar with Adding and Ordering nodes in these structures.   
 * Advanced Key learning 3:  Implement [Java Generic <T> and the Java Iterable interface](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
 
-1. Challenge #1, reverse order
+1. Challenge #1, reverse order (recommendation is to build a Stack)
 ```text
 // Place elements into Queue
-1 -> 2 -> 3 -> nil
+7 -> 4 -> 8 -> nil
 
 // Reverse order of elements
-3 -> 2 -> 1 -> nil
+8 -> 4 -> 7 -> nil
 
 // Print out the following:
 3
 2
 1
 ```
-2. Challenge #2, Insert element
+2. Challenge #2, Insert and Remove element
 ```text
 // Before
 1 -> 2 -> 4 -> nil
+// After
+1 -> 2 -> 3 -> 4 nil
 
+// Before
 1 -> 2 -> 3 -> 4 nil
 // After
+1 -> 3 -> 4 nil
+
 ```
 
 
