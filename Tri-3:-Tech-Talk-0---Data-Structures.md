@@ -100,15 +100,23 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 
 
 ### #Do these exercises now, as individuals.  You will be building a "Data Structures Project".  You may consult with this as pairs, but everyone will have their own GitHub repository.  You can add it to replit and may want to follow menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
-1. Write a Java function to swap two numbers.  Identify variable assignment in your code.  
- For example: 
+1. Write a Java Class and Method to swap two numbers.  Here is some starter code... 
 
 ```java
-int age1 = 21;  
-int age2 = 16; 
-System.out.println(age1,age2;)  
-// Write a Java method to swap age with lowest age first  
-print(age1, age2)
+    public static void swapper(int n0, int n1) {
+        IntByReference a = new IntByReference(n0);
+        IntByReference b = new IntByReference(n1);
+        System.out.println("Before: " + a + " " + b);
+        a.swapLowHigh(b);  // conditionally build swap method to change values of a, b
+        System.out.println("After: " + a + " " + b);
+        System.out.println();
+    }
+
+    public static void main(String[] ags) {
+        IntByReference.swapper(21, 16);
+        IntByReference.swapper(16, 21);
+        IntByReference.swapper(16, -1);
+    }
 ```
 
 2. Write a python program to print a 3x3 formatted matrix as shown below, using lists and nested loops.      
