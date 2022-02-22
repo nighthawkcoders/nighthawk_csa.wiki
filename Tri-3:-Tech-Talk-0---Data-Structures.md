@@ -101,7 +101,7 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 
 ### Do these exercises now, as individuals.  In Tri3, you will be building a "Data Structures Project".  You may consult with this as pairs or study groups, but everyone will have their own GitHub repository.  You can add it to Replit and may want to follow a menu similar to my [Nighthawk Replit Console Project](https://replit.com/@jmort1021/Java-Hello-Series#Main.java):
 
-1. Write a Java Class and Method to swap two numbers.  Key learning 1: Pass-by-Value and Pass-by Reference are two key concepts when passing parameters through code.  Key learning 2: Swap is a fundamental concept when sorting data.  Key learning 3: start working with toString method, this method is used to represent data in Class using a formatted String.  Here is some starter code on creating a Class to swap values by reference by creating you own data type... 
+1. Write a Java Class with Method(s) to swap two numbers.  Key learning 1: Pass-by-Value and Pass-by-Reference are two key concepts when passing parameters through code, to do a Swap you will need to consider changing value in the referenced objects.  Key learning 2: Swap is a fundamental concept when sorting data.  Key learning 3: start working with toString method, this method is used to represent data in Class using a formatted String.  Here is some starter code on creating a Class to swap values by reference by creating you own data type... 
 
 ```java
 public class IntByReference {
