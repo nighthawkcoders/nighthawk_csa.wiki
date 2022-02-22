@@ -10,7 +10,7 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 * Key learning 2: Become familiar with Adding and Ordering nodes in these structures.   
 * Advanced Key learning 3:  Implement [Java Generic <T> and the Java Iterable interface](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).
 
-1. Challenge #1, Build a stack
+1. Challenge #1, Build a stack and use it to revers a Queue
 ```text
 // Place elements into Queue
 (Head) 1 -> 2 -> 3 -> nil
@@ -23,18 +23,29 @@ As stated then "Data Structures" conversations usually begin with Arrays, which 
 // Print out the following:
 3 2 1
 ```
+
 2. Challenge #2, Insert and Remove element from Queue
 ```text
 // Before
 1 -> 2 -> 4 -> nil
-// After
+// After insert
 1 -> 2 -> 3 -> 4 nil
 
 // Before
 1 -> 2 -> 3 -> 4 nil
-// After
+// After delete
 1 -> 3 -> 4 nil
 
+```
+
+3. Challenge #3, Merge Sort step using 2 Queue's
+```text
+// Start with two Queue's
+(1st Queue) 1 -> 4 -> 5 -> 8 -> nil
+(2nd Queue) 2 -> 3 -> 6 -> 7 -> nil
+
+// Finish with a 3rd Queue 
+1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 nil
 ```
 
 
