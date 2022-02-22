@@ -102,7 +102,7 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 ### Do these exercises now, as individuals.  
 In Tri3, you will be building a "Data Structures Project".  You may consult with this as pairs or study groups, but everyone will have their own GitHub repository.  
 
-Before you start on data structures you should create a GitHub repository and allow for it to be connected and run through Replit.   Review the requirements for Replit, as well as create a menu to run your code.   Spend some time reviewing comments in the Menu code below.
+Before you start on data structures you should create a GitHub repository and allow for it to be connected and run through Replit.   Review the requirements for Replit to GitHub version control.   Spend some time reviewing comments in the Menu code below, this has many requirement recaps from CB Units.  Adapt this menu code for your "Individual Data Structures Project".
 
 ```java
 /*
@@ -169,6 +169,7 @@ public class Main {   //Everything in Java is inside a class, Squigs, Squigalies
                 System.out.println("Hello, World of Monkeys!");
                 break;
             case 2:
+                //Using a Class: AP CSA Unit 2
                 //Run Printy main method with null parameter
                 Printy.main(null);
                 break;
@@ -191,6 +192,7 @@ public class Main {   //Everything in Java is inside a class, Squigs, Squigalies
                 break;
 
             case 6:
+                //Using a Class: AP CSA Unit 2
                 //Run Biny main method with null parameter
                 Biny.main(null);
                 break;
