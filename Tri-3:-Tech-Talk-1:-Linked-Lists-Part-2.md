@@ -11,7 +11,31 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 * Key learning 2: Become familiar with managing data (aka nodes) in these structures.   
 * Advanced Key learning 3:  Implement Generic data and ForEach loop support, similar to Arrays and ArrayLists.  Here is sample [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).  FYI, Linked List and Queue implementations provided below.
 
-1. Challenge #1, Build a stack and use it to reverse a Queue.  Hint, this was implemented in [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
+1. Challenge #1, Add and Remove elements from Queue.  Note, illustration is purposely unordered.
+```text
+// Add "3" to queue
+// Before
+1 -> 2 -> 4 -> nil
+// After insert
+1 -> 2 -> 4 -> 3 -> nil
+
+// Dequeue or Remove
+1 -> 2 -> 4 -> 3 nil
+// After delete
+2 -> 4 -> 3 nil
+```
+
+2. Challenge #2, perform a merge or combination of 2 Queue's that are ordered.  This is a foundation step for future Merge sorting.
+```text
+// Start with two ordered Queue's
+(1st Queue) 1 -> 4 -> 5 -> 8 -> nil
+(2nd Queue) 2 -> 3 -> 6 -> 7 -> nil
+
+// Finish with a 3rd Queue 
+1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 nil
+```
+
+3. Challenge #3, Build a stack and use it to reverse a Queue.  Hint, a full stack was implemented in this code [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
 ```text
 // Place elements into Queue
 (Head) 1 -> 2 -> 3 -> nil
@@ -25,33 +49,8 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 3 2 1
 ```
 
-2. Challenge #2, Add and Remove element from Queue
-```text
-// Add "3" to queue
-// Before
-1 -> 2 -> 4 -> nil
-// After insert
-1 -> 2 -> 4 -> 3 -> nil
 
-// Dequeue or Remove
-1 -> 2 -> 4 -> 3 nil
-// After delete
-2 -> 4 -> 3 nil
-
-```
-
-3. Challenge #3, perform a merge or ordered combination of 2 Queue's
-```text
-// Start with two ordered Queue's
-(1st Queue) 1 -> 4 -> 5 -> 8 -> nil
-(2nd Queue) 2 -> 3 -> 6 -> 7 -> nil
-
-// Finish with a 3rd Queue 
-1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 nil
-```
-
-
-Below is a Queue and a Linked List implementation.  Unlike former code shared this contains implementation of a REAL Java Generic type and implements Iterable to support Java ForEach (enhanced For) loops.
+Below is a starter Queue and a Linked List implementation.  Unlike former code shared this contains implementation of a REAL Java Generic type and implements Iterable to support Java ForEach (enhanced For) loops.
 
 ```java
 package com.nighthawk.csa.utility.LinkedLists2;
