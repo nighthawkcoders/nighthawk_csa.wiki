@@ -256,7 +256,9 @@ Before: 16 -1
 After: -1 16
 ```
 
-2. Write a Java program to print a 3x3 formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.  Key learning 1: use the toString method to format and output String, using toString is a common way to see the data inside and object.  Key learning 2: college board requires familiarity with 2D-arrays, accessing cells using nested for loops is standard way to extract data from a matrix.  Here is a 2D Array, write code to perform output as shown.  
+2. Write a Java program to print a formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.  Key learning 1: use the toString method to format and output String, using toString is a common way to see the data inside and object.  Key learning 2: college board requires familiarity with 2D-arrays, accessing cells using nested for loops is standard way to extract data from a matrix.  
+
+Output the 2D Arrays, write code to perform output as shown.  
 
 ```java
 public class Matrix {
@@ -304,9 +306,17 @@ Keypad:
 7 8 9 
   0   
 
+  0   
+9 8 7 
+6 5 4 
+3 2 1 
+
 Numbers Systems:
 0 1 
 0 1 2 3 4 5 6 7 8 9 
 0 1 2 3 4 5 6 7 8 9 a b c d e f 
 
+f e d c b a 9 8 7 6 5 4 3 2 1 0 
+9 8 7 6 5 4 3 2 1 0 
+1 0 
 ```
