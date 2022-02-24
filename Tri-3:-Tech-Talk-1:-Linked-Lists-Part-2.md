@@ -167,11 +167,11 @@ class QueueIterator<T> implements Iterator<T> {
  * 1. "has a" Queue
  * 2. support management of Queue tasks (aka: titling, adding a list, printing)
  */
-class QueueManager {
+class QueueManager<T> {
     // queue data
     private final String name; // name of queue
     private int count = 0; // number of objects in queue
-    public final Queue<Object> queue = new Queue<>(); // queue object
+    public final Queue<T> queue = new Queue<>(); // queue object
 
     /**
      *  Queue constructor
@@ -185,7 +185,7 @@ class QueueManager {
      *  Queue constructor
      *  Title with series of Arrays of Objects
      */
-    public QueueManager(String name, Object[]... seriesOfObjects) {
+    public QueueManager(String name, T[]... seriesOfObjects) {
         this.name = name;
         this.addList(seriesOfObjects);
     }
@@ -193,10 +193,10 @@ class QueueManager {
     /**
      * Add a list of objects to queue
      */
-    public void addList(Object[]... seriesOfObjects) {
-        for (Object[] objects: seriesOfObjects)
-            for (Object o : objects) {
-                this.queue.add(o);
+    public void addList(T[]... seriesOfObjects) {
+        for (T[] objects: seriesOfObjects)
+            for (T data : objects) {
+                this.queue.add(data);
                 this.count++;
             }
     }
@@ -207,8 +207,8 @@ class QueueManager {
     public void printQueue() {
         System.out.println(this.name + " count: " + count);
         System.out.print(this.name + " data: ");
-        for (Object o : queue)
-            System.out.print(o + " ");
+        for (T data : queue)
+            System.out.print(data + " ");
         System.out.println();
     }
 }
