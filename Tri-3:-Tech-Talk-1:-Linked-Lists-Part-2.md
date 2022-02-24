@@ -11,20 +11,36 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 * Key learning 2: Become familiar with managing data (aka nodes) in these structures.   
 * Advanced Key learning 3:  Implement Generic data and ForEach loop support, similar to Arrays and ArrayLists.  Here is sample [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).  FYI, Linked List and Queue implementations provided below.
 
-1. Challenge #1, Add and Delete elements from Queue.  Add has been provided in code below.  You will need to write Delete, to enhance this implementation of Queue. 
+1. Challenge #1, Add and Delete elements from Queue.  Working with the code that is given,  you will need to adjust Add and write Delete, to output from the Queue as follows. 
 ```text
-// Add "3" to queue, purposely illustrating that add will not order
-// Before
-1 -> 2 -> 4 -> nil
-// After insert
-1 -> 2 -> 4 -> 3 -> nil
-
-// Dequeue or Remove
-1 -> 2 -> 4 -> 3 nil
-// After delete
-2 -> 4 -> 3 nil
-// Print the dequeued element 
-1
+Enqueued data: seven
+Words count: 1, data: seven 
+Enqueued data: slimy
+Words count: 2, data: seven slimy 
+Enqueued data: snakes
+Words count: 3, data: seven slimy snakes 
+Enqueued data: sallying
+Words count: 4, data: seven slimy snakes sallying 
+Enqueued data: slowly
+Words count: 5, data: seven slimy snakes sallying slowly 
+Enqueued data: slithered
+Words count: 6, data: seven slimy snakes sallying slowly slithered 
+Enqueued data: southward
+Words count: 7, data: seven slimy snakes sallying slowly slithered southward 
+Dequeued data: seven
+Words count: 6, data: slimy snakes sallying slowly slithered southward 
+Dequeued data: slimy
+Words count: 5, data: snakes sallying slowly slithered southward 
+Dequeued data: snakes
+Words count: 4, data: sallying slowly slithered southward 
+Dequeued data: sallying
+Words count: 3, data: slowly slithered southward 
+Dequeued data: slowly
+Words count: 2, data: slithered southward 
+Dequeued data: slithered
+Words count: 1, data: southward 
+Dequeued data: southward
+Words count: 0, data: null
 ```
 
 2. Challenge #2, perform a merge or combination of 2 Queue's that are ordered.  This is a foundation step for future Merge sorting.  IMO, this algorithm is easier if you "peek" at data at the head of the queue, prior to performing dequeue action.
