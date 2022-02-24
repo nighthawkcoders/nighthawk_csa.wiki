@@ -11,7 +11,7 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 * Key learning 2: Become familiar with managing data (aka nodes) in these structures.   
 * Advanced Key learning 3:  Implement Generic data and ForEach loop support, similar to Arrays and ArrayLists.  Here is sample [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).  FYI, Linked List and Queue implementations provided below.
 
-1. Challenge #1, Add and Delete elements from Queue.  Add has been provided.  You will need to write Delete.  
+1. Challenge #1, Add and Delete elements from Queue.  Add has been provided in code below.  You will need to write Delete, to enhance this implementation of Queue. 
 ```text
 // Add "3" to queue, purposely illustrating that add will not order
 // Before
@@ -27,7 +27,7 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 1
 ```
 
-2. Challenge #2, perform a merge or combination of 2 Queue's that are ordered.  This is a foundation step for future Merge sorting.
+2. Challenge #2, perform a merge or combination of 2 Queue's that are ordered.  This is a foundation step for future Merge sorting.  IMO, this algorithm is easier if you "peek" at data at the head of the queue, prior to performing dequeue action.
 ```text
 // Start with two ordered Queue's
 (1st Queue) 1 -> 4 -> 5 -> 8 -> nil
@@ -37,7 +37,7 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 nil
 ```
 
-3. Challenge #3, Build a stack and use it to reverse a Queue.  Hint, a full stack was implemented in this code [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
+3. Challenge #3, Build a stack and use it to reverse the order of a Queue.  FYI, here is an implementation of [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java).
 ```text
 // Place elements into Queue
 (Head) 1 -> 2 -> 3 -> nil
