@@ -11,9 +11,9 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 * Key learning 2: Become familiar with managing data (aka nodes) in these structures.   
 * Advanced Key learning 3:  Implement Generic data and ForEach loop support, similar to Arrays and ArrayLists.  Here is sample [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).  FYI, Linked List and Queue implementations provided below.
 
-1. Challenge #1, Add and Remove elements from Queue.  Note, illustration is purposely unordered.
+1. Challenge #1, Add and Delete elements from Queue.  Add has been provided.  You will need to write Delete.  
 ```text
-// Add "3" to queue
+// Add "3" to queue, purposely illustrating that add will not order
 // Before
 1 -> 2 -> 4 -> nil
 // After insert
@@ -23,6 +23,8 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 1 -> 2 -> 4 -> 3 nil
 // After delete
 2 -> 4 -> 3 nil
+// Print the dequeued element 
+1
 ```
 
 2. Challenge #2, perform a merge or combination of 2 Queue's that are ordered.  This is a foundation step for future Merge sorting.
