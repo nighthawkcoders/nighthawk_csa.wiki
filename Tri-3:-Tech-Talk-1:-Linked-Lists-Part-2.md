@@ -50,7 +50,7 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 ```
 
 
-Below is a Queue and a Linked List implementation.  Unlike former code shared this contains implementation of a REAL Java Generic <T> and implements Iterable to support Java ForEach (enhanced For) loops.
+Below is a Queue and a Linked List implementation.  Unlike former code shared this contains implementation of a REAL Java Generic type and implements Iterable to support Java ForEach (enhanced For) loops.
 
 ```java
 package com.nighthawk.csa.utility.LinkedLists2;
@@ -65,7 +65,7 @@ import java.util.Iterator;
  * Queue: custom implementation
  * @author     John Mortensen
  *
- * 1. Uses custome LinkedList of Generic type T
+ * 1. Uses custom LinkedList of Generic type T
  * 2. Implements Iterable
  * 3. "has a" LinkedList for head and tail
  */
