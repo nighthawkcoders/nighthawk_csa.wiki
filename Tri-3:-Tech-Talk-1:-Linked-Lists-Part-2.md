@@ -11,7 +11,7 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 * Key learning 2: Become familiar with managing data (aka nodes) in these structures.   
 * Advanced Key learning 3:  Implement Generic data and ForEach loop support, similar to Arrays and ArrayLists.  Here is sample [Java Generic T and the Java Iterable interface by Geeks4Geeks](https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/).  FYI, Linked List and Queue implementations provided below.
 
-1. Challenge #1, Build a stack and use it to reverse a Queue.  Hint, [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
+1. Challenge #1, Build a stack and use it to reverse a Queue.  Hint, this was implemented in [Stack without Generic T and Iterable](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/Stack.java)
 ```text
 // Place elements into Queue
 (Head) 1 -> 2 -> 3 -> nil
@@ -25,23 +25,24 @@ As stated, most "Data Structures" conversations usually begin with Arrays, which
 3 2 1
 ```
 
-2. Challenge #2, Insert and Remove element from Queue
+2. Challenge #2, Add and Remove element from Queue
 ```text
+// Add "3" to queue
 // Before
 1 -> 2 -> 4 -> nil
 // After insert
-1 -> 2 -> 3 -> 4 nil
+1 -> 2 -> 4 -> 3 -> nil
 
-// Before
-1 -> 2 -> 3 -> 4 nil
+// Dequeue or Remove
+1 -> 2 -> 4 -> 3 nil
 // After delete
-1 -> 3 -> 4 nil
+2 -> 4 -> 3 nil
 
 ```
 
-3. Challenge #3, Merge Sort step using 2 Queue's
+3. Challenge #3, perform a merge or ordered combination of 2 Queue's
 ```text
-// Start with two Queue's
+// Start with two ordered Queue's
 (1st Queue) 1 -> 4 -> 5 -> 8 -> nil
 (2nd Queue) 2 -> 3 -> 6 -> 7 -> nil
 
