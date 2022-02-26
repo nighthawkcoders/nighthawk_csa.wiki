@@ -219,5 +219,5 @@ Final result: 101.00
 ```
 
 ### Assignment
-1. Build a calculator process expressions as indicated.
-2. Try adding a SQRT() or POW() functions.
+1. Build a calculator to process expressions as listed with output above.
+2. Investigate Wikipedia pseudo code and try adding a SQRT() functions.
