@@ -56,3 +56,45 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
 
     }
 ```
+
+# Other key calculator parts
+* Your calculator will need a driver for testing.  In your driver, you will need to consider multiple conditions, for instance changes with precedence...
+
+```java
+ Calculator simpleMath = new Calculator("100 + 200  * 3");
+ System.out.println("Simple Math\n" + simpleMath);
+
+ Calculator parenthesisMath = new Calculator("(100 + 200)  * 3");
+ System.out.println("Parenthesis Math\n" + parenthesisMath);
+
+ Calculator allMath = new Calculator("200 % 300 + 5 + 300 / 200 + 1 * 100");
+ System.out.println("All Math\n" + allMath);
+
+ Calculator allMath2 = new Calculator("200 % (300 + 5 + 300) / 200 + 1 * 100");
+ System.out.println("All Math2\n" + allMath2);
+
+```
+
+* To support precedence and parenthesis you will need Data Structures to represent rules
+
+```java
+// Helper definition for supported operators
+    private final Map<String, Integer> OPERATORS = new HashMap<>();
+    {
+        // Map<"token", precedence>
+        OPERATORS.put("*", 3);
+        OPERATORS.put("/", 3);
+        OPERATORS.put("%", 3);
+        OPERATORS.put("+", 4);
+        OPERATORS.put("-", 4);
+    }
+
+    // Helper definition for supported operators
+    private final Map<String, Integer> SEPARATORS = new HashMap<>();
+    {
+        // Map<"separator", not_used>
+        SEPARATORS.put(" ", 0);
+        SEPARATORS.put("(", 0);
+        SEPARATORS.put(")", 0);
+    }
+```
