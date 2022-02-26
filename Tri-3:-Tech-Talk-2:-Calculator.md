@@ -218,3 +218,6 @@ Reverse Polish Notation: [200, 300, 5, +, 300, +, %, 200, /, 1, 100, *, +]
 Final result: 101.00
 ```
 
+### Assignment
+1. Build a calculator process expressions as indicated.
+2. Try adding a SQRT() or POW() functions.
