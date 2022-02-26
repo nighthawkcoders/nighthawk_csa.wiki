@@ -75,10 +75,10 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
 
 ```
 
-* To support precedence and parenthesis you will need Data Structures to represent rules
+* To support mathematical expressions you need to define Data Structures to define operators
 
 ```java
-// Helper definition for supported operators
+    // Helper definition for supported operators
     private final Map<String, Integer> OPERATORS = new HashMap<>();
     {
         // Map<"token", precedence>
@@ -88,6 +88,9 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
         OPERATORS.put("+", 4);
         OPERATORS.put("-", 4);
     }
+```
+* To support terms or tokens in mathematical expression you need to define symbols (other than operators) that split terms of expression
+```java
 
     // Helper definition for supported operators
     private final Map<String, Integer> SEPARATORS = new HashMap<>();
@@ -98,3 +101,120 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
         SEPARATORS.put(")", 0);
     }
 ```
+
+* To work with these operators and separators you will need to test functions
+
+```java
+    // Test if token is an operator
+    private boolean isOperator(String token) {
+        // find the token in the hash map
+        return OPERATORS.containsKey(token);
+    }
+
+    // Test if token is an separator
+    private boolean isSeperator(String token) {
+        // find the token in the hash map
+        return SEPARATORS.containsKey(token);
+    }
+
+    // Compare precedence of operators.
+    private Boolean isPrecedent(String token1, String token2) {
+        // token 1 is precedent if it is greater than token 2
+        return (OPERATORS.get(token1) - OPERATORS.get(token2) >= 0) ;
+    }
+``` 
+
+* No that we have basic anatomy of an expression and RPN algorithm, we need to think of flow of control to determine terms/tokens, RPN, and then calculate the final result.  This flow can be used as the constructor.
+```java
+// Create a 1 argument constructor expecting a mathematical expression
+    public Calculator(String expression) {
+        // original input
+        this.expression = expression;
+
+        // parse expression into terms
+        this.termTokenizer();
+
+        // place terms into reverse polish notation
+        this.tokensToReversePolishNotation();
+
+        // calculate reverse polish notation
+        this.rpnToResult();
+    }
+```
+
+* Write methods to support calculation, capture attributes along the way and have a toString method for the attributes captured as follows.
+
+```java
+    // Key instance variables
+    private final String expression;
+    private ArrayList<String> tokens;
+    private ArrayList<String> reverse_polish;
+    private Double result;
+
+    // Print the expression, terms, and result
+    public String toString() {
+        return ("Original expression: " + this.expression + "\n" +
+                "Tokenized expression: " + this.tokens.toString() + "\n" +
+                "Reverse Polish Notation: " +this.reverse_polish.toString() + "\n" +
+                "Final result: " + String.format("%.2f", this.result));
+    }
+```
+
+* Here is sample output for the calculator
+
+```text
+Simple Math
+Original expression: 100 + 200  * 3
+Tokenized expression: [100, +, 200, *, 3]
+Reverse Polish Notation: [100, 200, 3, *, +]
+Final result: 700.00
+
+Parenthesis Math
+Original expression: (100 + 200)  * 3
+Tokenized expression: [(, 100, +, 200, ), *, 3]
+Reverse Polish Notation: [100, 200, +, 3, *]
+Final result: 900.00
+
+Fraction Math
+Original expression: 100.2 - 99.3
+Tokenized expression: [100.2, -, 99.3]
+Reverse Polish Notation: [100.2, 99.3, -]
+Final result: 0.90
+
+Modulo Math
+Original expression: 300 % 200
+Tokenized expression: [300, %, 200]
+Reverse Polish Notation: [300, 200, %]
+Final result: 100.00
+
+Division Math
+Original expression: 300/200
+Tokenized expression: [300, /, 200]
+Reverse Polish Notation: [300, 200, /]
+Final result: 1.50
+
+Multiplication Math
+Original expression: 300 * 200
+Tokenized expression: [300, *, 200]
+Reverse Polish Notation: [300, 200, *]
+Final result: 60000.00
+
+All Math
+Original expression: 200 % 300 + 5 + 300 / 200 + 1 * 100
+Tokenized expression: [200, %, 300, +, 5, +, 300, /, 200, +, 1, *, 100]
+Reverse Polish Notation: [200, 300, %, 5, +, 300, 200, /, +, 1, 100, *, +]
+Final result: 306.50
+
+All Math2
+Original expression: 200 % (300 + 5 + 300) / 200 + 1 * 100
+Tokenized expression: [200, %, (, 300, +, 5, +, 300, ), /, 200, +, 1, *, 100]
+Reverse Polish Notation: [200, 300, 5, +, 300, +, %, 200, /, 1, 100, *, +]
+Final result: 101.00
+
+All Math3
+Original expression: 200%(300+5+300)/200+1*100
+Tokenized expression: [200, %, (, 300, +, 5, +, 300, ), /, 200, +, 1, *, 100]
+Reverse Polish Notation: [200, 300, 5, +, 300, +, %, 200, /, 1, 100, *, +]
+Final result: 101.00
+```
+
