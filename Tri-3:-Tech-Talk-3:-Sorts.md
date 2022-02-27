@@ -12,7 +12,7 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Build a Wiki that describes your Sort implementations and the Big O complexity of that implementation.
 * Establish analytics for comparisons and swaps average to perform each sort, run each at least 10 times and calculate an average
 * Additionally, establish a timer and calculate average time for each of the sorts.
-* Make a final/judgement on best sort considering Data Structures, Comparisons, Swaps, Big O complexity, and Time.
+* Make a final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
 
 
  
