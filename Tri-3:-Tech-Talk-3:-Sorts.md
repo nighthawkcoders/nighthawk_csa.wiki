@@ -8,7 +8,7 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Here are the Sorts that should work well with a Queue: Bubble Sort, Selection Sort, Insertion Sort
 * Consider Merge Sort and its nature.  Build a custom Merge Sort using a data structure that supports binary analysis.
 
-### Objective 3: Perform analysis on all of these sorts using 5,000 random pieces of data.
+### Objective 2: Perform analysis on all of these sorts using 5,000 random pieces of data.
 * Build a Wiki that describes your Sort implementations and the Big O complexity of that implementation.
 * Establish analytics for comparisons and swaps average to perform each sort, run each at least 10 times and calculate an average
 * Additionally, establish a timer and calculate average time for each of the sorts.
