@@ -124,7 +124,7 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
     }
 ``` 
 
-* No that we have basic anatomy of an expression and RPN algorithm, we need to think of flow of control to determine terms/tokens, RPN, and then calculate the final result.  This flow can be used as the constructor.
+* After thinking about basic anatomy of an expression and RPN algorithm, we need to think of flow of control to go from terms/tokens, RPN, and ultimately calculate the final result.  In this flow, a Class can be established to manage the Calculator object.  The Constructor can receive an expression and establish a sequence to produce a result.
 ```java
 // Create a 1 argument constructor expecting a mathematical expression
     public Calculator(String expression) {
@@ -142,7 +142,44 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
     }
 ```
 
-* Write methods to support calculation, capture attributes along the way and have a toString method for the attributes captured as follows.
+* A Term tokenizer is used to change the String expression into a series of tokens that constitute distinct elements of a Mathematical expression.
+```java
+    // Term Tokenizer takes original expression and converts it to ArrayList of tokens
+    private void termTokenizer() {
+        // contains final list of tokens
+        this.tokens = new ArrayList<>();
+
+        int start = 0;  // term split starting index
+        StringBuilder multiCharTerm = new StringBuilder();    // term holder
+        for (int i = 0; i < this.expression.length(); i++) {
+            Character c = this.expression.charAt(i);
+            if ( isOperator(c.toString() ) || isSeperator(c.toString())  ) {
+                // 1st check for working term and add if it exists
+                if (multiCharTerm.length() > 0) {
+                    tokens.add(this.expression.substring(start, i));
+                }
+                // Add operator or parenthesis term to list
+                if (c != ' ') {
+                    tokens.add(c.toString());
+                }
+                // Get ready for next term
+                start = i + 1;
+                multiCharTerm = new StringBuilder();
+            } else {
+                // multi character terms: numbers, functions, perhaps non-supported elements
+                // Add next character to working term
+                multiCharTerm.append(c);
+            }
+
+        }
+        // Add last term
+        if (multiCharTerm.length() > 0) {
+            tokens.add(this.expression.substring(start));
+        }
+    }
+```
+
+* Write the remaining methods to support calculation, capture attributes, and establish a toString to output for the attributes.
 
 ```java
     // Key instance variables
@@ -160,7 +197,7 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
     }
 ```
 
-* Here is sample output for the calculator
+* Finally, here is sample output for the calculator
 
 ```text
 Simple Math
