@@ -255,16 +255,16 @@ def menu(banner, options):
         try:  # try to run as playground function
             action = prompts.get(choice)[1]
             exec(open(action).read())
-        finally:
+        except:
             try:  # try to run as function
                 action()
-            finally:
+            except:
                 print(f"Bad action: {action}")
             # end function try
         # end playground try
     except ValueError:  # not a number error
         print(f"Not a number: {choice}")
-    finally:  # traps all other errors
+    except:  # traps all other errors
         print(f"Invalid choice: {choice}")
     # end validation try
 
