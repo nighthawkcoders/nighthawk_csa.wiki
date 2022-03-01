@@ -217,7 +217,61 @@ public class Main {   //Everything in Java is inside a class, Squigs, Squigalies
 }
 ```
 
-1. Write a Java Class with Method(s) to swap two numbers.  Key learning 1: Pass-by-Value and Pass-by-Reference are two key concepts when passing parameters through code, to do a Swap you will need to consider changing value in the referenced objects.  Key learning 2: Swap is a fundamental concept when sorting data.  Key learning 3: start working with toString method, this method is used to represent data in Class using a formatted String.  Here is some starter code on creating a Class to swap values by reference by creating you own data type... 
+### Challenges
+
+1. Write a new menu using Java try and catch.  Here is a sample in Python, that work off an options list.  List is formatted as {0: ["Title", Method]}.  Instead of Method you may want pass an object and have a standard method to be run.
+
+```python
+"""
+menuy.py - function style menu
+"""
+
+
+# Main menu example
+def menu(banner, options):
+    # header for menu
+    print()
+    print(banner)
+
+    # build a dictionary from options
+    prompts = {0: ["Exit", None]}
+    for op in options:
+        index = len(prompts)
+        prompts[index] = op
+
+    # print menu or dictionary
+    for key, value in prompts.items():
+        print(key, '->', value[0])
+
+    # get user choice
+    choice = input("Type your choice> ")
+
+    # execute selection
+    try:  # try converting to integer
+        # convert to number
+        choice = int(choice)
+        if choice == 0:  # exit choice, stop loop
+            return  # return means leave function
+        try:  # try to run as playground function
+            action = prompts.get(choice)[1]
+            exec(open(action).read())
+        finally:
+            try:  # try to run as function
+                action()
+            finally:
+                print(f"Bad action: {action}")
+            # end function try
+        # end playground try
+    except ValueError:  # not a number error
+        print(f"Not a number: {choice}")
+    finally:  # traps all other errors
+        print(f"Invalid choice: {choice}")
+    # end validation try
+
+    menu(banner, options)  # recursion, start menu over again
+```
+
+2. Write a Java Class with Method(s) to swap two numbers and add to Menu.  Key learning 1: Pass-by-Value and Pass-by-Reference are two key concepts when passing parameters through code, to do a Swap you will need to consider changing value in the referenced objects.  Key learning 2: Swap is a fundamental concept when sorting data.  Key learning 3: start working with toString method, this method is used to represent data in Class using a formatted String.  Here is some starter code on creating a Class to swap values by reference by creating you own data type... 
 
 ```java
 public class IntByReference {
@@ -256,7 +310,7 @@ Before: 16 -1
 After: -1 16
 ```
 
-2. Write a Java program to print a formatted matrix as shown below.  Arrays and nested loops are fundamental to data structures.  Key learning 1: use the toString method to format and output String, using toString is a common way to see the data inside and object.  Key learning 2: college board requires familiarity with 2D-arrays, accessing cells using nested for loops is standard way to extract data from a matrix.  
+3. Write a Java program to print a formatted matrix in ways shown below, add to menu.  Arrays and nested loops are fundamental to data structures.  Key learning 1: use the toString method to format and output String, using toString is a common way to see the data inside and object.  Key learning 2: college board requires familiarity with 2D-arrays, accessing cells using nested for loops is standard way to extract data from a matrix.  
 
 Output the 2D Arrays, write code to perform output as shown.  
 
