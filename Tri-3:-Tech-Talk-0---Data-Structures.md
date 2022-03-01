@@ -99,10 +99,10 @@ Fibonacci List = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 9
 ```
 
 
-### Do these exercises now, as individuals.  
+### Start and Individual Java Project 
 In Tri3, you will be building a "Data Structures Project".  You may consult with this as pairs or study groups, but everyone will have their own GitHub repository.  
 
-Before you start on data structures you should create a GitHub repository and allow for it to be connected and run through Replit.   Review the requirements for Replit to GitHub version control.   Spend some time reviewing comments in the Menu code below, this has many requirement recaps from CB Units.  Adapt this menu code for your "Individual Data Structures Project".
+Before you start on data structures you should create a GitHub repository and allow for it to be connected and run through Replit.   Review the requirements for Replit to GitHub version control.   Spend some time reviewing comments in the Menu code below, you need to "**Comment the Heck out of your Project**".  Adapt this menu code for your "Individual Data Structures Project" and some things from Tri 2 or before.
 
 ```java
 /*
