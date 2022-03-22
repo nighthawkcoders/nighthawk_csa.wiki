@@ -256,6 +256,39 @@ Final result: 101.00
 ```
 
 ### Assignment
-1. Build a calculator to process expressions as listed with output above.
-2. Extra credit.  Build variable assignment and evaluation into your expressions (a = 2; a + 1)
-3. Extra credit.  Investigate Wikipedia article and pseudo code and try adding a SQRT() and ^ (Square Root and Square).  Try building Pythagoras expression.
+1. Build a calculator to process expressions and ultimately change RPN to a calculation.
+
+```java
+    // Takes RPN and produces a final result
+    private void rpnToResult()
+    {
+        // stack is used to hold calculation while using RPN rules for calculation
+        Stack stack = new Stack();
+
+        // reverse_polish is processed and ultimately used to produce final result
+        for (String token : this.reverse_polish)
+        {
+            // If the token is a number push it onto the stack
+            if (!isOperator(token))
+            {
+                stack.push(token);
+            }
+            else
+            {
+                // Pop the two top entries
+
+                // Based off of Token calculated intermediate results
+                Double result;      // use double to hold result
+                switch (token) {    // token is the operator
+                   // calculations
+                }
+
+                // Push intermediate result back onto the stack
+            }
+        }
+        // Pop final result and set as final result for expression
+    }
+```
+
+2. Extra credit.  Build variable assignment and evaluation into your expressions (a = 2; a + 1).
+3. Extra credit.  Investigate Wikipedia article and pseudo code and try adding a SQRT() and ^ (Square Root and Square).  Try building Pythagoras expression.  Defining ^ leads into adding right associativity.
