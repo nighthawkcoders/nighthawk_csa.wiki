@@ -257,4 +257,4 @@ Final result: 101.00
 
 ### Assignment
 1. Build a calculator to process expressions as listed with output above.
-2. Investigate Wikipedia pseudo code and try adding a SQRT() functions.
+2. Investigate Wikipedia pseudo code and try adding a SQRT() and ^ (Square Root and Square).
