@@ -3,7 +3,7 @@ In Tech Talk 1 you should have made your own Stack.   This will be an important 
 
 ### Calculator Theory
 * In mathematics, an expression or mathematical expression is a finite combination of symbols that is well-formed according to rules that depend on the context.
-* In computers, expression can be hard to calculate with precedence rules. In computer math we often convert strings into Reverse Polish Notation (RPN) using the [Shunting-yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm).  Review Wikipedia diagram and the code and you will see the need for a Stack.
+* In computers, expression can be hard to calculate with precedence rules. In computer math we often convert strings into Reverse Polish Notation (RPN, 3 + 4 becomes 3 4 +) using the [Shunting-yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm).  Review Wikipedia diagram and the code and you will see the need for a Stack.
 
 ```java
 // Takes tokens and converts to Reverse Polish Notation (RPN), this is one where the operator follows its operands.
