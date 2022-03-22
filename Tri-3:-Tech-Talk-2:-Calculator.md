@@ -275,7 +275,7 @@ Final result: 101.00
             {
                 // Pop the two top entries
 
-                // Based off of Token calculated intermediate results
+                // Based off of Token operator calculate result
 
                 // Push result back onto the stack
             }
