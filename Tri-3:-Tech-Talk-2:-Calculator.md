@@ -257,4 +257,5 @@ Final result: 101.00
 
 ### Assignment
 1. Build a calculator to process expressions as listed with output above.
-2. Investigate Wikipedia pseudo code and try adding a SQRT() and ^ (Square Root and Square).
+2. Extra credit.  Build variable assignment and evaluation into your expressions (a = 2; a + 1)
+3. Extra credit.  Investigate Wikipedia article and pseudo code and try adding a SQRT() and ^ (Square Root and Square).  Try building Pythagoras expression.
