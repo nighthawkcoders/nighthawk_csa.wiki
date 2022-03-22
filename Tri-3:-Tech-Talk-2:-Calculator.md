@@ -283,6 +283,6 @@ Final result: 101.00
         // Pop final result and set as final result for expression
     }
 ```
-
+2. Build in Power of operator ^: 2 ^ 1 = 2, 2 ^ 2 = 4, 2 ^ 3 = 8
 2. Extra credit.  Build variable assignment and evaluation into your expressions (a = 2; a + 1).
-3. Extra credit.  Investigate Wikipedia article and pseudo code and try adding a SQRT() and ^ (Square Root and Square).  Try building Pythagoras expression.  Defining ^ leads into adding right associativity.
+3. Extra credit.  Investigate Wikipedia article and pseudo code and try adding a SQRT().  Try building Pythagoras expression.
