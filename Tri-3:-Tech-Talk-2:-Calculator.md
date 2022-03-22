@@ -262,28 +262,22 @@ Final result: 101.00
     // Takes RPN and produces a final result
     private void rpnToResult()
     {
-        // stack is used to hold calculation while using RPN rules for calculation
-        Stack stack = new Stack();
+        // Stack used to hold calculation while process RPN
+        Stack calculation = new Stack();
 
-        // reverse_polish is processed and ultimately used to produce final result
-        for (String token : this.reverse_polish)
+        // for loop to process RPN
         {
-            // If the token is a number push it onto the stack
-            if (!isOperator(token))
+            // If the token is a number
             {
-                stack.push(token);
+                // Push number to stack
             }
-            else
+            // else
             {
                 // Pop the two top entries
 
                 // Based off of Token calculated intermediate results
-                Double result;      // use double to hold result
-                switch (token) {    // token is the operator
-                   // calculations
-                }
 
-                // Push intermediate result back onto the stack
+                // Push result back onto the stack
             }
         }
         // Pop final result and set as final result for expression
