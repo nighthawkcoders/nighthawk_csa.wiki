@@ -11,13 +11,13 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Average the results for each each Sort, run each at least 12 times and 5000 elements.  You should throw out High and Low when doing analysis.
 * Make your final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
 
-### Objective 2 (optional):  Blow me away for auto 100% on all Data Structures work. 
+### Objective 2 (optional):  Blow me away for auto 100% on all Data Structures work, caveat for calculator. 
 * Perform sorting and analysis on your own Data Structure and skip but incorporate requirements from Objective #1.
 * Defend it in Live Grading with Teacher satisfaction.
 * Requirements... Requires GitHub Pages, Analysis.  Requires Talk about it.  
 * Purpose is to build data structure with functionality similar to what was done on ArrayList sort method.
 * Must be done on your own data structure.  Must contain minimum of 3 different Sorts, merge sort would be amazing.
-* Allows you to receive maximum credit on the DS1, DS2, and Sorts.  Also, maximum credit on Menu if it is of Quality and Organized.
+* Allows you to receive maximum credit on the DS1, DS2 (still need string calculator), and Sorts.  Also, maximum credit on Menu if it is of Quality and Organized.
 * Allows you option to skip any "mandatory CB study activities" in 4 weeks after Spring Break with automatic A. 
 * My sample of [Insertion Sort on Link List](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/CircleQueue.java#L168-L209).   
 
