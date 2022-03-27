@@ -13,8 +13,8 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Establish analytics including time, comparisons and swaps. Average the results for each each sort, run each at least 12 times and calculate an average.  You should through out High and Low when doing analysis.  Often there is initial loading of libraries or other factors that may not be directly associated with the sort.
 * Make a final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
 
-### Extra credit Object 3:  Perform analysis and sorting on your own LinkList
-* Here is example how I did it: 
+### Blow me away or Extra credit Object 3:  Perform sorting on your own Data Structure.
+* My sample of [Insertion Sort on Link List](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/CircleQueue.java#L168-L209).  This allows implementor to do something similar to what was done on ArrayList sort method. 
 
 ### Hints
 * Here is some basic code for timing an ArrayList using built in sort.  Run to see sample output.
