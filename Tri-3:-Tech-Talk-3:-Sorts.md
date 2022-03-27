@@ -14,7 +14,7 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Make a final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
 
 ### Blow me away for auto 100% on all Data Structures work  :  
-* Perform sorting and analysis on your own Data Structure and skip Object #2.
+* Perform sorting and analysis on your own Data Structure and skip but incorporate requirements from Objective #2.
 * Defend it in Live Grading with Teacher satisfaction.
 * Requirements... Requires GitHub Pages, Analysis.  Requires Talk about it.  
 * Purpose is to build data structure with functionality similar to what was done on ArrayList sort method.
