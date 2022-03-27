@@ -4,17 +4,15 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Note most of the algorithms have discussion videos on College Board.
 * There are hundreds of resources for all of these on Google and in YouTube videos.
 
-### Objective 1: Build all of these into a data structures.
-* CB wants you to work with Bubble Sort, Selection Sort, Insertion Sort and Merge Sort.
-* Build custom sorts of these type.
-
-### Objective 2: Perform analysis on all of these sorts using 5,000 random pieces of data.
+### Objective 1: Perform analysis on all of these sorts using 5,000 random pieces of data.
+* Build custom Bubble Sort, Selection Sort, Insertion Sort and Merge Sort. 
 * Build a GitHub page that describes Sort implementations and the Big O complexity of these Sorts.
-* Establish analytics including time, comparisons and swaps. Average the results for each each sort, run each at least 12 times and calculate an average.  You should through out High and Low when doing analysis.  Often there is initial loading of libraries or other factors that may not be directly associated with the sort.
-* Make a final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
+* Establish analytics including: time, comparisons and swaps.
+* Average the results for each each Sort, run each at least 12 times and 5000 elements.  You should throw out High and Low when doing analysis.
+* Make your final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
 
-### Blow me away for auto 100% on all Data Structures work  :  
-* Perform sorting and analysis on your own Data Structure and skip but incorporate requirements from Objective #2.
+### Objective 2 (optional):  Blow me away for auto 100% on all Data Structures work. 
+* Perform sorting and analysis on your own Data Structure and skip but incorporate requirements from Objective #1.
 * Defend it in Live Grading with Teacher satisfaction.
 * Requirements... Requires GitHub Pages, Analysis.  Requires Talk about it.  
 * Purpose is to build data structure with functionality similar to what was done on ArrayList sort method.
