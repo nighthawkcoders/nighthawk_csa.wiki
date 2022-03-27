@@ -13,8 +13,15 @@ During Trimester 2 we discussed [Sort algorithms](https://github.com/nighthawkco
 * Establish analytics including time, comparisons and swaps. Average the results for each each sort, run each at least 12 times and calculate an average.  You should through out High and Low when doing analysis.  Often there is initial loading of libraries or other factors that may not be directly associated with the sort.
 * Make a final/judgement on best sort considering Data Structure loading, Comparisons, Swaps, Big O complexity, and Time.
 
-### Blow me away or Extra credit Object 3:  Perform sorting on your own Data Structure.
-* My sample of [Insertion Sort on Link List](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/CircleQueue.java#L168-L209).  This allows implementor to do something similar to what was done on ArrayList sort method. 
+### Blow me away for auto 100% on all Data Structures work  :  
+* Perform sorting and analysis on your own Data Structure and skip Object #2.
+* Defend it in Live Grading with Teacher satisfaction.
+* Requirements... Requires GitHub Pages, Analysis.  Requires Talk about it.  
+* Purpose is to build data structure with functionality similar to what was done on ArrayList sort method.
+* Must be done on your own data structure.  Must contain minimum of 3 different Sorts, merge sort would be amazing.
+* Allows you to receive maximum credit on the DS1, DS2, and Sorts.  Also, maximum credit on Menu if it is of Quality and Organized.
+* Allows you option to skip any "mandatory CB study activities" in 4 weeks after Spring Break with automatic A. 
+* My sample of [Insertion Sort on Link List](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/utility/LinkedLists/CircleQueue.java#L168-L209).   
 
 ### Hints
 * Here is some basic code for timing an ArrayList using built in sort.  Run to see sample output.
