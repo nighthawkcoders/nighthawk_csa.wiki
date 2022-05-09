@@ -11,4 +11,4 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
     private Collection<Role> roles = new ArrayList<>();
 ```
 
-### Objective 2: Introduce the Roles [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/Role.java) and JPA file
+### Objective 2: Introduce the Roles [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/Role.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/RoleJpaRepository.java) file
