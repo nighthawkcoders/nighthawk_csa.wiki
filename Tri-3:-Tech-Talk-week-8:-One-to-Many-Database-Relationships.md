@@ -14,5 +14,21 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
 ### Objective 2: Introduce the Roles [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/Role.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/RoleJpaRepository.java) file
 
 ### Objective 3: Runner and Populating Test Data
+```
+    @Bean
+    CommandLineRunner run(ModelRepository modelRepository) {
+        return args -> {
+            // make sure every record added has a Default encrypted password and ROLE_STUDENT
+            modelRepository.defaults("123querty", "ROLE_STUDENT");
 
+            // make sure privileged roles exist for Teacher
+            modelRepository.addRoleToPerson("jmort1021@gmail.com", "ROLE_TEACHER");
+            modelRepository.addRoleToPerson("jmort1021@gmail.com", "ROLE_ADMIN");
+
+            // Validate/test by performing output to console
+            System.out.println(modelRepository.listAll());
+            System.out.println(modelRepository.listAllRoles());
+        };
+    }
+```
 Methods that we call to populate.
