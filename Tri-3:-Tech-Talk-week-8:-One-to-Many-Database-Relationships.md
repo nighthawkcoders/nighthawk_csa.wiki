@@ -42,3 +42,4 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
 
 - You are able to test whether the database is actually being populated by the according roles, passwords, and users.
 ![image](https://user-images.githubusercontent.com/72889453/167689687-3e7ef2ac-477d-47aa-96bd-9a3fdd26472c.png)
+- Above, you can see the printed list of all the users within the database when running the project
