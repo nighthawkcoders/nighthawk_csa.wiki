@@ -32,13 +32,13 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
     }
 ```
 - In this example, we are populating the test data by making sure that previously added users will be given a default encrypted password of '123querty' as well as the role 'ROLE_STUDENT'
-- This code can be seen in the ModelInit File [here](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), and by running the print statements below:
+- This code can be seen in the ModelInit File [here](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), and by running the print statements below
 
-''' java
+``` java
             // Validate/test by performing output to console
             System.out.println(modelRepository.listAll());
             System.out.println(modelRepository.listAllRoles());
-'''
+```
 
 - You are able to test whether the database is actually being populated by the according roles, passwords, and users.
 Methods that we call to populate.
