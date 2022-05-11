@@ -6,10 +6,13 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
 
 ### Objective 1: Review Setup of the Person [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/person/Person.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/person/PersonJpaRepository.java) file
 
+* Key point on setting up a relationship between POJO (ultimately SQL tables) is the Annotation "@ManyToMany" and the reference to Role within the Collection<Role> in the Person POJO.
+
 ```java
  @ManyToMany(fetch = EAGER)
     private Collection<Role> roles = new ArrayList<>();
 ```
+
 
 ### Objective 2: Introduce the Roles [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/Role.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/RoleJpaRepository.java) file
 
