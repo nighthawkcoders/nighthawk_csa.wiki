@@ -13,8 +13,9 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
     private Collection<Role> roles = new ArrayList<>();
 ```
 
-
 ### Objective 2: Introduce the Roles [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/Role.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/RoleJpaRepository.java) file
+
+* Role is setup as an independent Table within the Database.  This enables a Person to have 0, 1 or many Role(s) references from the Role Collection in Person to the Role table.   In this example we have ROLE_STUDENT, ROLE_TEACHER, ROLE_ADMIN as unique rows with the Role table.  A Person can have 0 or all of the Roles with the Collection<Role>.
 
 ### Objective 3: Runner and Populating Test Data
 ``` java
