@@ -16,6 +16,35 @@ During Trimester 2 we discussed database relationship using Person and Scrum Tea
 ### Objective 2: Introduce the Roles [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/Role.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/role/RoleJpaRepository.java) file
 * Role is setup as an independent Table within the Database.  This enables a Person to have 0, 1 or many Role(s) references from the Role Collection in Person to the Role table.   In this example we have ROLE_STUDENT, ROLE_TEACHER, ROLE_ADMIN as unique rows with the Role table.  A Person can have 0 or all of the Roles with the Collection<Role>.
 ```java
+protected void configure(HttpSecurity http) throws Exception { //THis is going to be altered to use the JWT
+        // security rules
+        http
+            .authorizeRequests()
+                .antMatchers(POST, "/api/person/post/**").hasAnyAuthority("ROLE_STUDENT")
+                .antMatchers(DELETE, "/api/person/delete/**").hasAnyAuthority("ROLE_ADMIN")
+                .antMatchers("/database/personupdate/**").hasAnyAuthority("ROLE_STUDENT")
+                .antMatchers("/database/persondelete/**").hasAnyAuthority("ROLE_ADMIN")
+                .antMatchers( "/api/person/**").permitAll()
+                .antMatchers( "/api/refresh/token/**").permitAll()
+                .antMatchers("/", "/starters/**", "/frontend/**", "/mvc/**", "/database/person/**", "/database/personcreate", "/database/scrum/**", "/course/**").permitAll()
+                .anyRequest().authenticated()
+                .and()
+            .formLogin()
+                .loginPage("/login")
+                .permitAll()
+                .and()
+            .logout()
+                .logoutRequestMatcher(new AntPathRequestMatcher("/logout"))
+                .logoutSuccessUrl("/database/person")
+                .permitAll()
+        ;
+        // Cross-Site Request Forgery needs to be disabled to allow activation of JS Fetch URIs
+        http.csrf().disable();
+    }
+```
+* Here we see examples of role restrictions through http auth requests
+* ROLE_STUDENT can be seen with post authority, while delete authority is reserved for ROLE_ADMIN
+```java
  /* UserDetailsService Overrides and maps Person & Roles POJO into Spring Security */
     @Override
     public org.springframework.security.core.userdetails.UserDetails loadUserByUsername(String email) throws UsernameNotFoundException {
