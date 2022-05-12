@@ -62,7 +62,15 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
 ```
 * role.getName() is used to iterate through all accounts with "role" and are given SimpleGrantedAuthority
 * EX: Role "ADMIN" gets authentication while role "USER" does not
-
+```java
+ public void saveRole(Role role) {
+        Role roleObj = roleJpaRepository.findByName(role.getName());
+        if (roleObj == null) {  // only add if it is not found
+            roleJpaRepository.save(role);
+        }
+    }
+```
+* after checking if roleObj is null (no role), the new role can be saved
 
 ### Objective 3: Runner and Populating Test Data
 ``` java
