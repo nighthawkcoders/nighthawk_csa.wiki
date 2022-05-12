@@ -72,6 +72,7 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
 ```
 * after checking if roleObj is null (no role), the new role can be saved
 
+
 ### Objective 3: Adding Roles using Sqlite3 terminal tools
 ```sql
 MacBook-Pro-3:nighthawk_csa3 johnmortensen$ sqlite3 sqlite.db 
@@ -95,7 +96,7 @@ sqlite> select * from role;
 sqlite> 
 ```
 
-### Objective 4: Runner and correcting and showing Test Data
+### Objective 4: CommandLineRunner used to add, correct, and show Data
 
 * This [ModelInit](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), CommandLineRunner is checked when application is loaded.  This method is used to validate checks on data, by making sure data expectations are met, prior to user interaction with the system.
    * Role data is setup here as CRUD UI has not been constructed
