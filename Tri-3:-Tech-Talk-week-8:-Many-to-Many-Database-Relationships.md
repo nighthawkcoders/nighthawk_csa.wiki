@@ -6,7 +6,8 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
     * Figure out your data relationships
     * Accomplish objectives #1-#4 by Tuesday Tech Talk
 
-### During Trimester 2 we discussed database relationships in Tables using Person and Scrum Team POJOs.  This example will show a Many-to-Many relationship using Person and Roles tables.   This is 1st step to helping Teams build User Accounts and Roles to support Authentication (who you are) and Authorization (level of access).
+### Man-to-Many relationships
+Remember Trimester 2 we discussed database relationships in Tables using Person and Scrum Team POJOs.  This example will show a Many-to-Many relationship using Person and Roles tables.   This is 1st step to helping Teams build User Accounts and Roles to support Authentication (who you are) and Authorization (level of access).
 
 * Many-to-Many
     * Each Person can have 0, 1, to Many Roles
