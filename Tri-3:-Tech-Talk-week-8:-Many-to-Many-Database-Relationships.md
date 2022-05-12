@@ -1,13 +1,17 @@
-# Build a One-to-Many Database Relationship
+# Build a Many-to-Many Database Relationship
 Persistent data for a user is a big key to any Web Application. This tech talk is focused on building a relational table for User roles. 
-During Trimester 2 we discussed database relationships in Tables using Person and Scrum Team POJOs.  This example will show a One-to-Many relationship using Person and Roles tables.   This is 1st step to helping Teams build User Accounts and Roles to support Authentication (who you are) and Authorization (level of access).
+During Trimester 2 we discussed database relationships in Tables using Person and Scrum Team POJOs.  This example will show a Many-to-Many relationship using Person and Roles tables.   This is 1st step to helping Teams build User Accounts and Roles to support Authentication (who you are) and Authorization (level of access).
+
+* Many-to-Many
+    * Each Person can have 0, 1, to Many Roles
+    * Each Role can be associated with 0, 1, to Many Persons
 
 * This lectures goes beyond CB, but is very consistent with enhancing Computer Science students understanding of Data Structures.
-* There are many resources for One-to-Many relationship, however this one was found by Charlie Zhu and will assist with the final 3 Tech Talks given in class:  https://www.youtube.com/watch?v=VVn9OG9nfH0&t=6350s
+* There are many resources for Many-to-Many relationship, however this one was found by Charlie Zhu and will assist with the final 3 Tech Talks given in class:  https://www.youtube.com/watch?v=VVn9OG9nfH0&t=6350s
 
 ### Objective 1: Review Setup of the Person [POJO](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/person/Person.java) and [JPA](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/person/PersonJpaRepository.java) file
 
-* Key point on setting up a relationship between POJO (ultimately SQL tables) is the Annotation "@ManyToMany" and the reference to Role within the Collection<Role> in the Person POJO.
+* Key point on setting up a relationship between POJO (ultimately SQL tables) is the Annotation "@ManyToMany" and the reference to Role within the Collection<Role> in the Person POJO.   The fetch = Eager will fetch and load the associated Role(s) when the Person is accessed.
 
 ```java
  @ManyToMany(fetch = EAGER)
