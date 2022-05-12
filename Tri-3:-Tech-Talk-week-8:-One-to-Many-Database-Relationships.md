@@ -97,12 +97,31 @@ sqlite>
 
 ### Objective 4: Runner and correcting and showing Test Data
 
-- This [ModelInit](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), helps intialize test data by making sure after changing schema users will be given a default encrypted password of '123querty' as well as the role 'ROLE_STUDENT'
+* This [ModelInit](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), CommandLineRunner is checked when application is loaded.  This method is used to validate checks on data, by making sure data expectations are met, prior to user interaction with the system.
+   * Role data is setup here as CRUD UI has not been constructed
+   * With addition of Encryption, checks are made on Person Password to make sure records are encrypted
+   * With addition of Roles, every Person is checked for STUDENT_ROLE
+   * Teacher is check for additional roles.
 
 ``` java
+    @Component // Scans Application for ModelInit Bean, this detects CommandLineRunner
+public class ModelInit {
+    // Inject repositories
+    @Autowired RoleJpaRepository roleJpaRepository;
+    @Autowired ModelRepository modelRepository;
+
     @Bean
-    CommandLineRunner run(ModelRepository modelRepository) {
+    CommandLineRunner run() {  // The run() method will be executed after the application starts
         return args -> {
+            // Fail safe data validations
+
+            // make sure Role database is populated with defaults
+            String[] roles = {"ROLE_STUDENT", "ROLE_TEACHER", "ROLE_ADMIN", "ROLE_TESTER"};
+            for (String role : roles) {
+                if (roleJpaRepository.findByName(role) == null)
+                    roleJpaRepository.save(new Role(null, role));
+            }
+
             // make sure every record added has a Default encrypted password and ROLE_STUDENT
             modelRepository.defaults("123querty", "ROLE_STUDENT");
 
@@ -110,20 +129,16 @@ sqlite>
             modelRepository.addRoleToPerson("jmort1021@gmail.com", "ROLE_TEACHER");
             modelRepository.addRoleToPerson("jmort1021@gmail.com", "ROLE_ADMIN");
 
-            // Validate/test by performing output to console
+            // review/validate/test by performing output to console
             System.out.println(modelRepository.listAll());
             System.out.println(modelRepository.listAllRoles());
         };
     }
+}
 ```
 
-- You are able to test whether the database is actually being populated by the according roles, passwords, and users with listAll methods.
+* To see if the database is actually being populated by the according roles, passwords, and users a couple of output statements are added to the CommandLineRunner (listAll(), listAllRoles()).  Observe Password Encryption or Roles in the IntelliJ run window as illustrated ...
 ![image](https://user-images.githubusercontent.com/72889453/167689687-3e7ef2ac-477d-47aa-96bd-9a3fdd26472c.png)
-- These statements output list of all the users within the database when running the project. As you can see, the passwords are encrypted.
 
-``` java
-            // Validate/test by performing output to console
-            System.out.println(modelRepository.listAll());
-            System.out.println(modelRepository.listAllRoles());
-```
+
 
