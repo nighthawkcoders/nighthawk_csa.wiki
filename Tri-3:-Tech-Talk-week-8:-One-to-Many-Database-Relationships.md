@@ -73,7 +73,7 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
 * after checking if roleObj is null (no role), the new role can be saved
 
 ### Objective 3: Adding Roles using Sqlite3 terminal tools
-```sqlite
+```sql
 MacBook-Pro-3:nighthawk_csa3 johnmortensen$ sqlite3 sqlite.db 
 SQLite version 3.37.0 2021-12-09 01:34:53
 Enter ".help" for usage hints.
@@ -90,6 +90,9 @@ sqlite> INSERT INTO role (id, name) values (3, "ROLE_TESTER");
 sqlite> select * from role;
 0|ROLE_STUDENT
 1|ROLE_TEACHER
+2|ROLE_ADMIN
+3|ROLE_TESTER
+sqlite> 
 ```
 
 ### Objective 3: Runner and Populating Test Data
