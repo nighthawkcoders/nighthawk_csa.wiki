@@ -1,6 +1,12 @@
 # Build a Many-to-Many Database Relationship
 Persistent data for a user is a big key to any Web Application. This tech talk is focused on building a relational table for User roles. 
-During Trimester 2 we discussed database relationships in Tables using Person and Scrum Team POJOs.  This example will show a Many-to-Many relationship using Person and Roles tables.   This is 1st step to helping Teams build User Accounts and Roles to support Authentication (who you are) and Authorization (level of access).
+
+* Goals form this Tech Talk
+    * Define and build your own database and tables for your project
+    * Figure out your data relationships
+    * Accomplish objectives #1-#4 by Tuesday Tech Talk
+
+### During Trimester 2 we discussed database relationships in Tables using Person and Scrum Team POJOs.  This example will show a Many-to-Many relationship using Person and Roles tables.   This is 1st step to helping Teams build User Accounts and Roles to support Authentication (who you are) and Authorization (level of access).
 
 * Many-to-Many
     * Each Person can have 0, 1, to Many Roles
@@ -91,7 +97,8 @@ public class ModelInit {
 * To see if the database is actually being populated by the according roles, passwords, and users a couple of output statements are added to the CommandLineRunner (listAll(), listAllRoles()).  Observe Password Encryption or Roles in the IntelliJ run window as illustrated ...
 ![image](https://user-images.githubusercontent.com/72889453/167689687-3e7ef2ac-477d-47aa-96bd-9a3fdd26472c.png)
 
-# Future insights
+### Future Objectives: Building http security and user authentication
+
 ```java
 protected void configure(HttpSecurity http) throws Exception { //THis is going to be altered to use the JWT
         // security rules
@@ -139,15 +146,7 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
 ```
 * role.getName() is used to iterate through all accounts with "role" and are given SimpleGrantedAuthority
 * EX: Role "ADMIN" gets authentication while role "USER" does not
-```java
- public void saveRole(Role role) {
-        Role roleObj = roleJpaRepository.findByName(role.getName());
-        if (roleObj == null) {  // only add if it is not found
-            roleJpaRepository.save(role);
-        }
-    }
-```
-* after checking if roleObj is null (no role), the new role can be saved
+
 
 
 
