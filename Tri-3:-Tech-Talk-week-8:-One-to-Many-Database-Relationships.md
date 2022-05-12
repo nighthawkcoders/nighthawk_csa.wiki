@@ -95,7 +95,10 @@ sqlite> select * from role;
 sqlite> 
 ```
 
-### Objective 3: Runner and Populating Test Data
+### Objective 4: Runner and correcting and showing Test Data
+
+- This [ModelInit](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), helps intialize test data by making sure after changing schema users will be given a default encrypted password of '123querty' as well as the role 'ROLE_STUDENT'
+
 ``` java
     @Bean
     CommandLineRunner run(ModelRepository modelRepository) {
@@ -113,8 +116,10 @@ sqlite>
         };
     }
 ```
-- In this example, we are populating the test data by making sure that previously added users will be given a default encrypted password of '123querty' as well as the role 'ROLE_STUDENT'
-- This code can be seen in the ModelInit File [here](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelInit.java), and by running the print statements below
+
+- You are able to test whether the database is actually being populated by the according roles, passwords, and users with listAll methods.
+![image](https://user-images.githubusercontent.com/72889453/167689687-3e7ef2ac-477d-47aa-96bd-9a3fdd26472c.png)
+- These statements output list of all the users within the database when running the project. As you can see, the passwords are encrypted.
 
 ``` java
             // Validate/test by performing output to console
@@ -122,6 +127,3 @@ sqlite>
             System.out.println(modelRepository.listAllRoles());
 ```
 
-- You are able to test whether the database is actually being populated by the according roles, passwords, and users.
-![image](https://user-images.githubusercontent.com/72889453/167689687-3e7ef2ac-477d-47aa-96bd-9a3fdd26472c.png)
-- Above, you can see the printed list of all the users within the database when running the project. As you can see, the passwords are encrypted.
