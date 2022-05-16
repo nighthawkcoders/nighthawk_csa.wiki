@@ -41,6 +41,25 @@ This Control method focuses on loading data for page.  Key logic is shared...
 ```
 
 ### Controller - Save Note
+```java
+
+    @PostMapping("/database/notes")
+    public String notesAdd(@Valid Note note, BindingResult bindingResult) {
+        // back to person ID on redirect
+        String redirect = "redirect:/database/notes/"+note.getPerson().getId();
+
+        // database errors
+        if (bindingResult.hasErrors()) {
+            return redirect;
+        }
+
+        // note is saved and person ID is pre-set
+        noteRepository.save(note);
+
+        // Redirect to next step
+        return redirect;
+    }
+```
 
 ### Frontend Form
 The Form is used for new Post/Blog.  Here are key elements...
