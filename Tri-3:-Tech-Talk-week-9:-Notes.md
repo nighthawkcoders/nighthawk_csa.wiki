@@ -8,11 +8,20 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
     * Build Frontend with Thymeleaf
 
 ### POJO
+POJO is the foundation for table definition.  Key parts are described...
+* The @ManyToOne annotation establishes relationship between this Note record and Person to which it belongs.
+* The @Column(columnDefinition="TEXT") enables SQL to define this as a very large (Blob) style database type.  This is not restricted in the database like a ordinary string.
+* FYI, the @Data entity is used as a shorthand for toString, getters, setters.
 
+```java
+package com.nighthawk.csa.mvc.database.note;
+
+import com.nighthawk.csa.mvc.database.person.Person;
+import lombok.*;
 
 import javax.persistence.*;
 import javax.validation.constraints.NotNull;
-```java
+
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
