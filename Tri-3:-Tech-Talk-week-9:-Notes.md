@@ -85,7 +85,7 @@ This Control method focuses on loading data for page.  Key logic is shared...
 * Person object is loaded through {id}
 * List<Note> object is loaded with JPA query which takes a Person object as parameter
 * Note object is prepared for Save operation in UI
-* The convertMarkdownToHTML method is built to change the saved text/markdown/html to HTML
+* Very important, the convertMarkdownToHTML method is built to change the saved text/markdown/html to HTML and has method "public static String convertMarkdownToHTML(String markdown)" and multiple import org.commonmark.* dependencies.  See [NoteViewController.java](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/note/NoteViewController.java)
 
 ```java
     @GetMapping("/database/notes/{id}")
