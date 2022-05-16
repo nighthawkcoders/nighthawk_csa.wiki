@@ -1,5 +1,5 @@
 # Build a Many-to-One Database Relationship
-Continuing with persistent data for a user, this tech talk is focused on building a relational table for User notes. 
+Continuing with persistent data for a user, this tech talk is focused on building a relational table for User notes. These notes support text/markdwon/html rendering.
 
 * Goals form this Tech Talk
     * Make POJO with Many-to-One relationship
@@ -20,7 +20,7 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
     * Resources: https://github.co
 
 ### Dependencies
-```pom
+```text
 <dependency>
     <groupId>org.commonmark</groupId>
     <artifactId>commonmark</artifactId>
