@@ -50,6 +50,10 @@ The Form is used for new Post/Blog.  Here are key elements...
 
 ### Frontend Display
 A table is used to display history of Post/Blog.  Here are key elements...
+* The "notes" is received as a data source that is specific to the logged in User
+* Uses th:each to process each element in list
+* UI preference is these are in reverse order and array is used to process them backwards (choice is to handle this in frontend but it could be handled in JPA query as well.
+* Very import "th:utext" is used to make sure it is rendered HTML versus text-based HTML
 
 ```html
     <div class="table-responsive">
