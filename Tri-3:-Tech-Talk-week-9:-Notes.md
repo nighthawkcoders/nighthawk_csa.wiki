@@ -30,7 +30,7 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
 POJO is the foundation for table definition.  Key parts are described...
 * The @ManyToOne annotation establishes relationship between this Note record and Person to which it belongs.
 * The @Column(columnDefinition="TEXT") enables SQL to define this as a very large (Blob) style database type.  This is not restricted in the database like a ordinary string.
-* FYI, the @Data entity is used as a shorthand for toString, getters, setters.
+* FYI, @Data is shortcut, it is like having @Getter, @Setter, @ToString, @EqualsAndHashCode and @RequiredArgsConstructor annotations on the class.
 
 ```java
 package com.nighthawk.csa.mvc.database.note;
