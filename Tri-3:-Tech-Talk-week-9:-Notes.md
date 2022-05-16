@@ -41,8 +41,11 @@ This Control method focuses on loading data for page.  Key logic is shared...
 ```
 
 ### Controller - Save Note
-```java
+This Control method focuses on saving the Note.  Key logic is shared...
+* After this method is done Error or Success, it needs to return to Notes page, the String redirect = "redirect:/database/notes/"+note.getPerson().getId() is to make sure it goes back to same Person
+* Note is saved via JPA: noteRepository.save(note);
 
+```java
     @PostMapping("/database/notes")
     public String notesAdd(@Valid Note note, BindingResult bindingResult) {
         // back to person ID on redirect
