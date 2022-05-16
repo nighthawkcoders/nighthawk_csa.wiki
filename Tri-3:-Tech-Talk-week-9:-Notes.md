@@ -7,6 +7,10 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
     * Establish Controller methods
     * Build Frontend with Thymeleaf
 
+* Requirement for Project
+    * Establish User created data in your Team Project
+    * Make sure that data is recorded in a Database
+
 ### POJO
 POJO is the foundation for table definition.  Key parts are described...
 * The @ManyToOne annotation establishes relationship between this Note record and Person to which it belongs.
