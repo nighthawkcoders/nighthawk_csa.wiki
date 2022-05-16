@@ -11,6 +11,23 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
     * Establish User created data in your Team Project
     * Make sure that data is recorded in a Database
 
+* References
+    * Runtime Sample [https://csa.nighthawkcodingsociety.com/database/notes/87](https://csa.nighthawkcodingsociety.com/database/notes/87)
+        * Access...
+        * tedison@example.com
+        * 123toby
+    * Code: https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/database
+    * Resources: https://github.co
+
+### Dependencies
+```pom
+<dependency>
+    <groupId>org.commonmark</groupId>
+    <artifactId>commonmark</artifactId>
+    <version>0.17.2</version>
+</dependency>
+```
+
 ### POJO
 POJO is the foundation for table definition.  Key parts are described...
 * The @ManyToOne annotation establishes relationship between this Note record and Person to which it belongs.
