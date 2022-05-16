@@ -13,6 +13,21 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
 ### Many-to-One relationships
 
 ### JPA
+This Class extends JPA which provides standard CRUD.  There is one additional method defined using JPA interface definitions, findAllByPerson which returns a List<Note> which is all notes for Person.
+
+```java
+package com.nighthawk.csa.mvc.database.note;
+
+import com.nighthawk.csa.mvc.database.person.Person;
+import com.nighthawk.csa.mvc.database.role.Role;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface NoteJpaRepository extends JpaRepository<Note, Long> {
+    List<Note> findAllByPerson(Person p);
+}
+```
 
 ### Controller - View Page
 This Control method focuses on loading data for page.  Key logic is shared...
