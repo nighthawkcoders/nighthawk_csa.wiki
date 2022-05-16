@@ -2,15 +2,35 @@
 Continuing with persistent data for a user, this tech talk is focused on building a relational table for User notes. 
 
 * Goals form this Tech Talk
-    * Make POJO for Notes table in your database
-    * Build the Many-to-One relationship
+    * Make POJO with Many-to-One relationship
     * Build JPA
     * Establish Controller methods
     * Build Frontend with Thymeleaf
 
 ### POJO
 
-### Many-to-One relationships
+
+import javax.persistence.*;
+import javax.validation.constraints.NotNull;
+```java
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Entity
+public class Note {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Long id;
+
+    @ManyToOne
+    @JoinColumn(name="person_id")
+    private Person person;
+
+    @NotNull
+    @Column(columnDefinition="TEXT")
+    private String text;
+}
+```
 
 ### JPA
 This Class extends JPA which provides standard CRUD.  There is one additional method defined using JPA interface definitions, findAllByPerson which returns a List<Note> which is all notes for Person.
