@@ -14,7 +14,33 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
 
 ### JPA
 
-### Controller
+### Controller - View Page
+This Control method focuses on loading data for page.  Key logic is shared...
+* This form needs to be called with valid {id}, this is achieved by loading through table
+* Person object is loaded through {id}
+* List<Note> object is loaded with JPA query which takes a Person object as parameter
+* Note object is prepared for Save operation in UI
+* The convertMarkdownToHTML method is built to change the saved text/markdown/html to HTML
+
+```java
+    @GetMapping("/database/notes/{id}")
+    public String notes(@PathVariable("id") Long id, Model model) {
+        Person person = modelRepository.get(id);
+        List<Note> notes = noteRepository.findAllByPerson(person);
+        Note note = new Note();
+        note.setPerson(person);
+
+        for (Note n : notes)
+            n.setText(convertMarkdownToHTML(n.getText()));
+
+        model.addAttribute("person", person);
+        model.addAttribute("notes", notes);
+        model.addAttribute("note", note);
+        return "mvc/database/notes";
+    }
+```
+
+### Controller - Save Note
 
 ### Frontend Form
 The Form is used for new Post/Blog.  Here are key elements...
