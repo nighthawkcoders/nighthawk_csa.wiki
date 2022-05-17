@@ -5,6 +5,7 @@
 - Admin role capabilities
 - Back End Code examples
 - Error Page pathway
+- Training Spring to use POJO person and roles
 
 BTBW has developed a security system that allows various users to sign in with roles. The two roles that are present right now are Admin and Student. The student role is able to delete users while the student role is not. 
 
