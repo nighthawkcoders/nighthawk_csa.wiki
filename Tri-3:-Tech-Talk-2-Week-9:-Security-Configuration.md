@@ -5,7 +5,7 @@
 - Admin role capabilities
 - Back End Code examples
 - Error Page pathway
-- Logout button
+- Reflection
 
 BTBW has developed a security system that allows various users to sign in with roles. The two roles that are present right now are Admin and Student. The student role is able to delete users while the student role is not. 
 
@@ -45,4 +45,9 @@ So what happens if a user Student role tries to delete another user without Auth
 The website loads to an error page that is able to understand that an Unauthorized user used a command that they are not able to.
 
 ![image](https://user-images.githubusercontent.com/72889453/168649911-7b241eb2-5832-4589-808c-07d0abf296c9.png)
+
+
+
+
+
 
