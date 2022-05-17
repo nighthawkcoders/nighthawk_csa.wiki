@@ -45,9 +45,8 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
         http.csrf().disable();
     }
 ```
-
-## Backend Code - Training Spring Security to use POJO Person and Roles
 ### [Link to ModelRepo](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelRepository.java)
+## Backend Code - Training Spring Security to use POJO Person and Roles
 
 ```java
 /* UserDetailsService Overrides and maps Person & Roles POJO into Spring Security */
