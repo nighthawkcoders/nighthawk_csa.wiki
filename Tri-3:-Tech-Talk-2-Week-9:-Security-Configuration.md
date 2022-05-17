@@ -3,13 +3,13 @@
 ## Main Ideas:
 - Differentiation between Admin and Student roles
 - Admin role capabilities
-- Logout button
 - Back End Code examples
 - Error Page pathway
-- Website Screenshots
+- Logout button
 
 BTBW has developed a security system that allows various users to sign in with roles. The two roles that are present right now are Admin and Student. The student role is able to delete users while the student role is not. 
 
+## Example of Back End Code
 ```
 protected void configure(HttpSecurity http) throws Exception { //THis is going to be altered to use the JWT
         // security rules
@@ -37,4 +37,12 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
         http.csrf().disable();
     }
 ```
+This code is the specific piece in the backend that differentiates between the two roles. 
+
+As seen above the DELETE api command is only given to the users with the role Admin, students only have the POST api command. For the DELETE command .antmatchers calls the method .hasAnyAuthority with the parameter "ROLE_ADMIN" This allows admins the access to delete users.
+
+So what happens if a user Student role tries to delete another user without Authority? 
+The website loads to an error page that is able to understand that an Unauthorized user used a command that they are not able to.
+
+![image](https://user-images.githubusercontent.com/72889453/168649911-7b241eb2-5832-4589-808c-07d0abf296c9.png)
 
