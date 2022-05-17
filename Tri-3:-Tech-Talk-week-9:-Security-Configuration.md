@@ -45,8 +45,6 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
     }
 ```
 
-![image](https://user-images.githubusercontent.com/72889453/168649911-7b241eb2-5832-4589-808c-07d0abf296c9.png)
-
 ## Backend Code - Training Spring Security to use POJO Person and Roles
 
 ```java
