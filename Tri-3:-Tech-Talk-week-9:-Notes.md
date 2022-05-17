@@ -14,7 +14,7 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
 * References
     * Runtime Sample [https://csa.nighthawkcodingsociety.com/database/notes/87](https://csa.nighthawkcodingsociety.com/database/notes/87)
         * Access... tedison@example.com  123toby
-    * All the Code, note contains majority of the work for this Tech Talk: https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/database
+    * All the Code, "note" folder contains majority of the work for this Tech Talk: https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/database
 
 ### Dependencies
 ```text
