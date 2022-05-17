@@ -7,6 +7,15 @@
 - Error Page pathway
 - Training Spring to use POJO person and roles
 
+## Edit
+- Person- Defines the POJO
+- Role- Assigns and stores each POJO id and name
+- ModelInit- Enter every user and their roles into database even old users. Prevents retyping every user in database
+- ModelRepo- Training and Overriding Spring Security to implement self database
+- Security Config- explained below
+- Model Config- spring login override
+
+
 ## Back End Code - Defining Access
 ### [Link to Repo- Security](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java)
 BTBW group has developed a security system that allows various users to sign in with roles. The two roles that are present right now are Admin and Student. The student role is able to delete users while the student role is not. 
