@@ -8,8 +8,7 @@
 - Training Spring to use POJO person and roles
 
 ## Back End Code - Defining Access
-### [Link to Repo- Security]
-(https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java)
+### [Link to Repo- Security](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java)
 BTBW group has developed a security system that allows various users to sign in with roles. The two roles that are present right now are Admin and Student. The student role is able to delete users while the student role is not. 
 This code is the specific piece in the backend that differentiates between the two roles. 
 
