@@ -1,4 +1,4 @@
-# Build a Many-to-One Database Relationship
+# Notes used as application for a Many-to-One Database Relationship (Many Notes to One Person)
 Continuing with persistent data for a user, this tech talk is focused on building a relational table for User notes. These notes support text/markdwon/html rendering.
 
 * Goals form this Tech Talk
@@ -16,7 +16,7 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
         * Access... tedison@example.com  123toby
     * All the Code, "note" folder contains majority of the work for this Tech Talk: https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/database
 
-### Dependencies
+### Dependencies - Add this to POM file for markdown support
 ```text
 <dependency>
     <groupId>org.commonmark</groupId>
@@ -25,7 +25,7 @@ Continuing with persistent data for a user, this tech talk is focused on buildin
 </dependency>
 ```
 
-### POJO
+### POJO - Define Note table and Many-to-One relationship
 POJO is the foundation for table definition.  Key parts are described...
 * The @ManyToOne annotation establishes relationship between this Note record and Person to which it belongs.
 * The @Column(columnDefinition="TEXT") enables SQL to define this as a very large (Blob) style database type.  This is not restricted in the database like a ordinary string.
@@ -59,7 +59,7 @@ public class Note {
 }
 ```
 
-### JPA
+### JPA - Find all Notes with Person Object
 This Class extends JPA which provides standard CRUD.  There is one additional method defined using JPA interface definitions, findAllByPerson which returns a List<Note> which is all notes for Person.
 
 ```java
@@ -102,7 +102,7 @@ This Control method focuses on loading data for page.  Key logic is shared...
     }
 ```
 
-### Controller - Save Note
+### Controller - Save Note via JPA method
 This Control method focuses on saving the Note.  Key logic is shared...
 * After this method is done Error or Success, it needs to return to Notes page, the String redirect = "redirect:/database/notes/"+note.getPerson().getId() is to make sure it goes back to same Person
 * Note is saved via JPA: noteRepository.save(note);
@@ -126,7 +126,7 @@ This Control method focuses on saving the Note.  Key logic is shared...
     }
 ```
 
-### Frontend Form
+### Frontend - Form and Action for New Note
 The Form is used for new Post/Blog.  Here are key elements...
 * The form is bound using bound to the note object (see th:object="${note}"). 
 * It is critical to have th:field="*{person.id}" hidden reference.  This will link Note to Person in backend save.
@@ -158,7 +158,7 @@ The Form is used for new Post/Blog.  Here are key elements...
       </form>
 ```
 
-### Frontend Display
+### Frontend - Display Existing Notes
 A table is used to display history of Post/Blog.  Here are key elements...
 * The "notes" is received as a data source that is specific to the logged in User
 * Uses th:each to process each element in list
