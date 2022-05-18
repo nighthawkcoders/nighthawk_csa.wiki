@@ -1,7 +1,10 @@
 # SECURITY CONFIG BY BTBW
 BTBW group has assisted on the development of the Spring Security System, it allows users (Person POJO) to sign in with roles (Role POJO). Two role are present currently, ROLE_ADMIN and ROLE_ADMIN. In this implementation the ROLE_STUDENT is NOT able to delete users,  you must be ROLE_ADMIN to perform this task. 
 
-## Main Ideas:
+## Main Ideas
+
+Spring Security Code is focused in these areas: [Database Folder](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/database), [Security Folder](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/security), and [Navbar fragment](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/fragments/nav.html#L116-L126).
+
 - Using Spring Security to Protect 
     - Defining POJOs
     - Authentication (LOGIN), requiring login to access certain parts of site
@@ -19,6 +22,7 @@ BTBW group has assisted on the development of the Spring Security System, it all
 - Security Config- explained below
 - Model Config- spring login override
 
+## Using Spring Security to Protect
 
 ## Back End Code - Defining Access
 ### [Link to Repo- Security](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java)
