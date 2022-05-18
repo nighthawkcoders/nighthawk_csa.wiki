@@ -1,11 +1,15 @@
-### SECURITY CONFIG BY BTBW
+# SECURITY CONFIG BY BTBW
+BTBW group has assisted on the development of the Spring Security System, it allows users (Person POJO) to sign in with roles (Role POJO). Two role are present currently, ROLE_ADMIN and ROLE_ADMIN. In the implementation the ROLE_STUDENT is NOT able to delete users,  you must be ROLE_ADMIN to perform this task. 
 
 ## Main Ideas:
-- Differentiation between Admin and Student roles
-- Admin role capabilities
-- Back End Code examples
-- Error Page pathway
-- Training Spring to use POJO person and roles
+- Using Spring Security to Protect 
+    - Defining POJOs
+    - Authentication (LOGIN), requiring login to access certain parts of site
+    - Authorization (ROLE), differentiation of permission between ROLE_ADMIN and ROLE_ADMIN
+- Building Configuration and Overrides to support Spring Security
+    - Back End Spring Security Overrides to use Person and Role POJOs
+    - Front End Error Page for 403 authorization failure
+    - Front End Page to Control Login/Logout buttons
 
 ## Edit
 - Person- Defines the POJO
@@ -18,8 +22,7 @@
 
 ## Back End Code - Defining Access
 ### [Link to Repo- Security](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java)
-BTBW group has developed a security system that allows various users to sign in with roles. The two roles that are present right now are Admin and Student. The student role is able to delete users while the student role is not. 
-This code is the specific piece in the backend that differentiates between the two roles. 
+
 
 As seen above the DELETE api command is only given to the users with the role Admin, students only have the POST api command. For the DELETE command .antmatchers calls the method .hasAnyAuthority with the parameter "ROLE_ADMIN" This allows admins the access to delete users.
 
