@@ -124,6 +124,14 @@ public class ModelRepository implements UserDetailsService
     }
 ```
 
+### Password is encoded before JPA save.  Spring Security does decoding within its system, later we will build login to send user and password to Spring Security.
+```java
+public void save(Person person) {
+        person.setPassword(passwordEncoder.encode(person.getPassword()));
+        personJpaRepository.save(person);
+    }
+```
+
 
 
 
