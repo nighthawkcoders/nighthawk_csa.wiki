@@ -113,7 +113,7 @@ public class ModelRepository implements UserDetailsService
     }
 ```
 
-### Password Encryption style (BCrype) is also managed with this file
+### Password Encryption style (BCrypt) is also managed with this file
 ```java
     // Setup Password style for Database storing and lookup
     @Autowired  // Inject PasswordEncoder
