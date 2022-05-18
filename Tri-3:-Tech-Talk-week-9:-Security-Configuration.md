@@ -175,8 +175,13 @@ Using Thymeleaf and Spring Security the Navbar toggles between Login/Logout base
 ```
 
 #### Authorization error - 403
-Following standard of 404 errors, a 403 page is inserted to provide better user experience versus Spring Boot error page.  [403.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/error/403.html)
+Following standard of 404 errors, a 403 page is inserted to provide better user experience versus Spring Boot error page.  [403.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/error/403.html).  Main purpose of this page is to direct the user back into the website with href.
 
-
-
+```html
+<div class="jumbotron jumbotron-fluid" style="text-align: center; ">
+    <h2>You don't have permission to do that! (Insufficient Role)</h2>
+        <a href="/">Go Home</a>
+    </div>
+</div>
+````
 
