@@ -1,5 +1,5 @@
 # SECURITY CONFIG BY BTBW
-BTBW group has assisted on the development of the Spring Security System, it allows users (Person POJO) to sign in with roles (Role POJO). Two role are present currently, ROLE_ADMIN and ROLE_ADMIN. In the implementation the ROLE_STUDENT is NOT able to delete users,  you must be ROLE_ADMIN to perform this task. 
+BTBW group has assisted on the development of the Spring Security System, it allows users (Person POJO) to sign in with roles (Role POJO). Two role are present currently, ROLE_ADMIN and ROLE_ADMIN. In this implementation the ROLE_STUDENT is NOT able to delete users,  you must be ROLE_ADMIN to perform this task. 
 
 ## Main Ideas:
 - Using Spring Security to Protect 
