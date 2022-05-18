@@ -174,6 +174,9 @@ Using Thymeleaf and Spring Security the Navbar toggles between Login/Logout base
     </th:block>
 ```
 
+#### Authorization error - 403
+Following standard of 404 errors, a 403 page is inserted to provide better user experience versus Spring Boot error page.  [403.html](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/error/403.html)
+
 
 
 
