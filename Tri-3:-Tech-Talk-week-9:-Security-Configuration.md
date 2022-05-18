@@ -132,7 +132,29 @@ public void save(Person person) {
     }
 ```
 
+### Frontend - Building Configuration and Overrides to support Spring Security
 
+#### Login Page (customizing your own)
+If you override the form, it needs to be built returning a username and password.  The override was setup in [MvcConfig](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/MvcConfig.java).  The purpose of override is so it follows Style guideline from the site.
+
+```html
+<form name="f" th:action="@{/login}" method="POST">
+    <table>
+        <tr th:if="${param.error}" class="alert alert-error">
+            Invalid username and password.
+        </tr>
+        <tr th:if="${param.logout}" class="alert alert-success">
+            You have been logged out.
+        </tr>
+        <!-- 'email' is mapped to 'username' for Spring Security -->
+        <tr><th><label for="username">Email</label></th></tr>
+        <tr><td><input type="email" id='username' name="username" size="20" required></td></tr>
+        <tr><th><label for="password">Password</label></th></tr>
+        <tr><td><input type="password" id="password" name="password" size="20" required></td></tr>
+        <tr><th><input type="submit" value="Submit"></th></tr>
+        <tr><td><a th:href="@{/database/personcreate}">Sign Up</a></td></tr>
+</table>
+````
 
 
 
