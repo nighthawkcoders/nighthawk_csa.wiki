@@ -158,6 +158,22 @@ If you override the form, it needs to be built returning a username and password
 </table>
 ````
 
+#### Navbar Customizations
+Using Thymeleaf and Spring Security the Navbar toggles between Login/Logout based off of Spring Security status.  
+```html
+<!-- Login/Logout -->
+    <th:block sec:authorize="isAnonymous()">
+    <div class="px-3">
+        <a th:href='@{/login}' class="link-dark">Login</a>
+    </div>
+    </th:block>
+    <th:block sec:authorize="isAuthenticated()">
+    <div class="px-3">
+       <a th:href='@{/logout}' class="link-dark">Logout</a>
+    </div>
+    </th:block>
+```
+
 
 
 
