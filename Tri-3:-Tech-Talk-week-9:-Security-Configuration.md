@@ -5,33 +5,62 @@ BTBW group has assisted on the development of the Spring Security System, it all
 
 Spring Security Code is focused in these areas: [Database Folder](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/database), [Security Folder](https://github.com/nighthawkcoders/nighthawk_csa/tree/master/src/main/java/com/nighthawk/csa/mvc/security), and [Navbar fragment](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/resources/templates/fragments/nav.html#L116-L126).
 
-- Using Spring Security to Protect 
+- Backend - Using Spring Security to Protect 
     - Defining POJOs
-    - Authentication (LOGIN), requiring login to access certain parts of site
-    - Authorization (ROLE), differentiation of permission between ROLE_ADMIN and ROLE_ADMIN
-- Building Configuration and Overrides to support Spring Security
     - Back End Spring Security Overrides to use Person and Role POJOs
-    - Front End Error Page for 403 authorization failure
-    - Front End Page to Control Login/Logout buttons
-
-## Edit
-- Person- Defines the POJO
-- Role- Assigns and stores each POJO id and name
-- ModelInit- Enter every user and their roles into database even old users. Prevents retyping every user in database
-- ModelRepo- Training and Overriding Spring Security to implement self database
-- Security Config- explained below
-- Model Config- spring login override
-
-## Using Spring Security to Protect
-
-## Back End Code - Defining Access
-### [Link to Repo- Security](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java)
+    - Authentication (LOGIN), requiring login to access certain parts of site
+    - Authorization (ROLE), differentiation of permission of ROLE_ADMIN and ROLE_ADMIN on
+    - Training Spring Security to work with POJOs and Security Config 
+- Frontend - Building Configuration and Overrides to support Spring Security
+    - Login Page (customizing your own)
+    - Navbar with Control Login/Logout buttons
+    - Error Page for 403 authorization failure
 
 
-As seen above the DELETE api command is only given to the users with the role Admin, students only have the POST api command. For the DELETE command .antmatchers calls the method .hasAnyAuthority with the parameter "ROLE_ADMIN" This allows admins the access to delete users.
+## Backend - Using Spring Security to Protect
+The key work of the backend and Spring Security is to associate user (Person) and their (Roles) with access to Get and Post Mappings.  Planning needs to go into your POJO to have role(s) associated with each person.  
 
-So what happens if a user Student role tries to delete another user without Authority? 
-The website loads to an error page that is able to understand that an Unauthorized user used a command that they are not able to.
+### Person POJO security relevant fragments.  Observe email, password, and role definitions.
+```java
+@Entity
+public class Person {
+    // automatic unique identifier for Person record
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Long id;
+
+    // email, password, roles are key to login and authentication
+    @NotEmpty
+    @Size(min=5)
+    @Column(unique=true)
+    @Email
+    private String email;
+
+    @NotEmpty
+    private String password;
+
+    // roles are stored in a "related" table
+    @ManyToMany(fetch = EAGER)
+    private Collection<Role> roles = new ArrayList<>();
+
+    ... 
+}
+```
+### Role POJO contains String to store ROLE_ADMIN, ROLE_STUDENT as distinct rows.  All users share same roles
+```java
+@Entity
+public class Role {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Long id;
+
+    @Column(unique=true)
+    private String name;
+}
+```
+
+## Back End Code - Authentication and Authorization
+### [SecurityConfig](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/security/SecurityConfig.java) provided through Spring Security enables developer to Authorize and Authentication different portions of the site based on Login and Roles.  Additionally, you are able to direct the next page on operations like login and logout.  Review .antmatchers statements.  This file is being established to support http for both Web viewing and API access.
 
 ``` java
 protected void configure(HttpSecurity http) throws Exception { //THis is going to be altered to use the JWT
@@ -60,8 +89,13 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
         http.csrf().disable();
     }
 ```
-## Backend Code - Training Spring Security to use POJO Person and Roles
-### [Link to ModelRepo](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelRepository.java)
+
+## Backend Code - Training Spring Security to work with POJO and Security Config 
+### [ModelRepo](https://github.com/nighthawkcoders/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/database/ModelRepository.java) implements UserDetailsService.  This associates user (Person) and roles (Role) with Spring Security as you can see with return values from method.
+
+```java
+public class ModelRepository implements UserDetailsService
+```
 
 ```java
 /* UserDetailsService Overrides and maps Person & Roles POJO into Spring Security */
@@ -78,6 +112,18 @@ protected void configure(HttpSecurity http) throws Exception { //THis is going t
         return new org.springframework.security.core.userdetails.User(person.getEmail(), person.getPassword(), authorities);
     }
 ```
+
+### Password Encryption style (BCrype) is also managed with this file
+```java
+    // Setup Password style for Database storing and lookup
+    @Autowired  // Inject PasswordEncoder
+    private PasswordEncoder passwordEncoder;
+    @Bean  // Sets up password encoding style
+    PasswordEncoder passwordEncoder(){
+        return new BCryptPasswordEncoder();
+    }
+```
+
 
 
 
