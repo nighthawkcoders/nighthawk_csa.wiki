@@ -18,4 +18,4 @@ The code provided allows user to upload Image into custom folder.
 
 ### Hack #3 establish a strategy to manage data being stored through Amazon S3 bucket
 - AWS S3 Object Container is a system used to manage content
-- S3 Bucket Concept: https://www.youtube.com/watch?v=-VVC7uTNJX8
+- S3 Bucket: https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/examples-s3.html
