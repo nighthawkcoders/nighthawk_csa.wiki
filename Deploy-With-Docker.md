@@ -67,7 +67,7 @@ $ docker run -d -p 80:8082 java-docker:v1.0.0
 ```
 * Check if it works
 ```
-$ curl --request GET --url http://localhost:8082 
+$ curl --request GET --url http://localhost:80 
 ```
 * List containers/running images
 ```
