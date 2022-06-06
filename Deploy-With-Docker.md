@@ -73,4 +73,5 @@ $ docker ps
 * If you need to stop a container, run:
 ```
 $ docker stop [container name]
+$ docker rm [container name]
 ```
