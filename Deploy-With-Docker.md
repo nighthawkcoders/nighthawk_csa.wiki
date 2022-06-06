@@ -5,6 +5,10 @@
      "features":{"buildkit" : true}
 }
 ```
+* Set maven default port `$sudo nano /SwanSonsOfLiberty1/src/main/resources/application.properties`, add the line:
+```
+server.port=8082
+```
 
 ## Make sure application works without docker
 * change directory to where code is stored
@@ -59,12 +63,11 @@ target
 * run java-docker:v1.0.0 image in detached mode so it's running in the
 background with the port as 80
 ```
-$ docker run -d -p 80:8082 java-docker:v1.0.0
+$ docker run -d -p 80:8082 java-docker:v1.0.1
 ```
 * Check if it works
 ```
-$ curl --request GET --url http://localhost:80 --header 'content-type:
-application/json'
+$ curl --request GET --url http://localhost:8082 
 ```
 * List containers/running images
 ```
