@@ -13,7 +13,7 @@ server.port=8082
 ## Make sure application works without docker
 * change directory to where code is stored
 ```
-$ cd /home/SwanSonsOfLiberty1
+$ cd ~/SwanSonsOfLiberty1
 ```
 * change script from dos to unix
 ```
