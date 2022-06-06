@@ -63,7 +63,7 @@ target
 * run java-docker:v1.0.0 image in detached mode so it's running in the
 background with the port as 80
 ```
-$ docker run -d -p 80:8082 java-docker:v1.0.1
+$ docker run -d -p 80:8082 java-docker:v1.0.0
 ```
 * Check if it works
 ```
