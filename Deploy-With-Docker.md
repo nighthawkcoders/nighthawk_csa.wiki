@@ -78,3 +78,6 @@ $ docker ps
 $ docker stop [container name]
 $ docker rm [container name]
 ```
+
+## Final check
+* try to access site online: http://13.57.221.100
