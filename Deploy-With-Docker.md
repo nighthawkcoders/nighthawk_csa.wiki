@@ -49,7 +49,7 @@ EXPOSE 8082
 target
 ```
 * Build image
-     * In the same directory as the Dockerfile run the following command to create a image that can be used for running with the tag java-docker:latest `$ docker build --tag java-docker`
+     * In the same directory as the Dockerfile run the following command to create a image that can be used for running with the tag java-docker:latest `$ docker build --tag java-docker .`
      * Create a new image with a tag of javak-docker:v1.0.0 based on java-docker:latest: `$ docker tag java-docker:latest java-docker:v1.0.0`
 
           * If you need to remove a tag, run: `$ docker rmi java-docker:v1.0.0`
