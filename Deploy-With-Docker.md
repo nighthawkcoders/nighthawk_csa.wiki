@@ -1,29 +1,27 @@
-## Enable Buildkit
-* Buildkit lets you build docker images, edit docker daemon `$ sudo nano /etc/docker/daemon.json`, add the lines: 
+## Clone and change directory to where project is stored, my HTTP Link is: https://github.com/nighthawkcoders/nighthawk_csa.git.
 ```
-{
-     "features":{"buildkit" : true}
-}
+$ cd
+$ git clone https://github.com/nighthawkcoders/nighthawk_csa.git
+$ cd nighthawk_csa
 ```
-* Set maven default port `$sudo nano /SwanSonsOfLiberty1/src/main/resources/application.properties`, add the line:
-```
-server.port=8082
-```
-
-## Make sure application works without docker
-* change directory to where code is stored
-```
-$ cd ~/SwanSonsOfLiberty1
-```
-* change script from dos to unix
+* Make sure Maven script is ready for use on Linux with execute permissions.
 ```
 $ sudo apt install -y dos2unix
 $ dos2unix ./mvnw
+$ chmod +x ./mvnw
 ```
-* Run script
+
+* Build script
 ```
-$ ./mvnw spring-boot:run
+$ ./mvnw package
 ```
+
+* Run jar file, look in target directory for recently built jar file, mine is 
+```
+$ java -jar target/<>
+```
+
+
 * you can end the script with ctrl+c
 
 ## Create dockerfile to use docker build
