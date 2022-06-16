@@ -44,7 +44,7 @@ public class typingController {
 ## Frontend
 Most of the code are done in JavaScript.
 
-The program starts off by fetching text from the backend using the URL shown in [frontend](#frontend).
+The program starts off by fetching text from the backend using the URL shown in [backend](#backend).
 
 Since the idea is based off of monkeytype, there are a few rules that this program follows:
 1. Each character in the text is `letter`
