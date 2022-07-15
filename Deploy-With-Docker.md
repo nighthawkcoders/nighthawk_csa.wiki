@@ -25,7 +25,7 @@ $ java -jar target/spring-0.0.1-SNAPSHOT.jar
 
 ## Create dockerfile to use docker build
 * edit Dockerfile `$ sudo nano Dockerfile`, add lines: 
-```
+```dockerfile
 # syntax=docker/dockerfile:1
 FROM openjdk:16-alpine3.13
 WORKDIR /app
