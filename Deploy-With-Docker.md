@@ -1,8 +1,8 @@
 ## Clone and change directory to where project is stored, my HTTP Link is: https://github.com/nighthawkcoders/nighthawk_csa.git.
 ```
 $ cd
-$ git clone https://github.com/nighthawkcoders/nighthawk_csa.git
-$ cd nighthawk_csa
+$ git clone https://github.com/nighthawkcoders/spring_portfolio.git
+$ cd spring_portfolio
 ```
 * Make sure Maven script is ready for use on Linux with execute permissions.
 ```
@@ -18,11 +18,10 @@ $ ./mvnw package
 
 * Run jar file, look in target directory for recently built jar file, mine is 
 ```
-$ java -jar target/<>
+$ java -jar target/spring-0.0.1-SNAPSHOT.jar
 ```
 
-
-* you can end the script with ctrl+c
+* At this point we will type ctrl+c as we will now run a Docker File to do this step
 
 ## Create dockerfile to use docker build
 * edit Dockerfile `$ sudo nano Dockerfile`, add lines: 
@@ -30,12 +29,12 @@ $ java -jar target/<>
 # syntax=docker/dockerfile:1
 FROM openjdk:16-alpine3.13
 WORKDIR /app
-COPY .mvn/ .mvn
-COPY mvnw pom.xml ./
-RUN ./mvnw dependency:go-offline
-COPY src ./src
-CMD ["./mvnw", "spring-boot:run"]
-EXPOSE 8082
+RUN apk update && apk upgrade && \
+    apk add --no-cache git 
+RUN git clone https://github.com/nighthawkcoders/spring_portfolio.git /app
+RUN ./mvnw package
+CMD ["java", "-jar", "target/spring-0.0.1-SNAPSHOT.jar"]
+EXPOSE 8080
 ```
 * Here's what these lines mean: 
      * `# syntax=docker/dockerfile:1`: This tells docker which syntax you want to use
@@ -65,17 +64,39 @@ $ docker run -d -p 8085:8080 java-backend:v1.0.0
 ```
 * Check if it works
 ```
-$ curl --request GET --url http://localhost:80 
+$ curl --request GET --url http://localhost:8085 
 ```
 * List containers/running images
 ```
 $ docker ps
 ```
-* If you need to stop a container, run:
+* At this point, we will stop and remove container as we will do this command via docker-compose:
 ```
 $ docker stop [container name]
 $ docker rm [container name]
 ```
+
+* edit docker-compose.yml `$ sudo nano docker-compose.yml`, add lines: 
+
+```yml
+version: '3'
+services:
+  web:
+    image: java_springv1
+    build: .
+    ports:
+      - "8085:8080"
+    volumes:
+      - persistent_volume:/app/volumes
+volumes:
+  persistent_volume:
+    driver: local
+    driver_opts:
+      o: bind
+      type: none
+      device: /home/ubuntu/spring_portfolio/volumes
+```
+
 
 ## Final check
 * try to access site online: http://13.57.221.100
